@@ -1,0 +1,1565 @@
+﻿[
+    {
+        "id":  1,
+        "name":  "Baby bottles",
+        "category":  "Baby Products",
+        "img":  "https://hips.hearstapps.com/hmg-prod/images/ghk-digital-testing-babybottles-067-68efb7fa14049.jpg?crop=0.669xw:1.00xh;0.117xw,0&resize=1200:* ",
+        "price":  50,
+        "description":  null
+    },
+    {
+        "id":  2,
+        "name":  "Onesides",
+        "category":  "Baby Products",
+        "img":  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTR04RTeTD9xoODceurJKbX59zHj7PFo_h8dG49sH1amw&s",
+        "price":  70,
+        "description":  null
+    },
+    {
+        "id":  3,
+        "name":  "Mittens",
+        "category":  "Baby Products",
+        "img":  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRxBorbZCsD7ZvskEv8SljscJel3o351Sagygx2Gxm1g&s=10",
+        "price":  70,
+        "description":  null
+    },
+    {
+        "id":  4,
+        "name":  "Baby carrier",
+        "category":  "Baby Products",
+        "img":  " https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdChLFG4b3_5IJkW2ep3gLVCdG95_F2RXs30NQq5fCJeGAkPcvWhP2r1Rn&s=10",
+        "price":  150,
+        "description":  null
+    },
+    {
+        "id":  5,
+        "name":  "Sleep suits",
+        "category":  "Baby Products",
+        "img":  "https://xcdn.next.co.uk/Common/Items/Default/Default/ItemImages/3_4Ratio/Search/Lge/V45935.jpg?im=Resize,width=450",
+        "price":  55,
+        "description":  null
+    },
+    {
+        "id":  6,
+        "name":  "Baby wash",
+        "category":  "Baby Products",
+        "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXhRrnYzWyyH0HujmXyoopE2ioXNGYlxtdb3QffQ5vvIrvFQmWWNUrkz4&s=10",
+        "price":  25,
+        "description":  null
+    },
+    {
+        "id":  7,
+        "name":  "Baby shampoo",
+        "category":  "Baby Products",
+       "img":"https://bodycareapparels.com/cdn/shop/files/shampoo_2_8d5f9ffe-bbfc-4055-b345-99ee035123c3.jpg?v=1769506619",
+        "price":  25,
+        "description":  null
+    },
+    {
+        "id":  8,
+        "name":  "Changing mat",
+        "category":  "Baby Products",
+               "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6O6U9csKeihu9ak3jW6LOHI4cQ7whxa_nOeVYbLTjsESkKhQggg6GM-Ld&s=10",
+        "price":  75,
+        "description":  null
+    },
+    {
+        "id":  9,
+        "name":  "Baby-diapers",
+        "category":  "Baby Products",
+               "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6CRXYkqleEKqnkAiW3gEZVta0XLZ9xG-llzckfEypkZyBKs_CPb2I9VxC&s=10",
+         "price":  120,
+        "description":  null
+    },
+    {
+        "id":  10,
+        "name":  "Pacifier",
+        "category":  "Baby Products",
+        "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2bvOqpxK0LypOCKXQomb6OnI5qr4kUHviIetwTvxkXoiUPzLa62XpeFg&s=10",
+        "price":  200,
+        "description":  null
+    },
+    {
+        "id":  11,
+        "name":  "Purse",
+        "category":  "Bags",
+        "img": "https://m.media-amazon.com/images/I/71vz71m5usL._AC_UY900_.jpg",
+        "price":  65,
+        "description":  null
+    },
+    {
+        "id":  12,
+        "name":  "Wallet",
+        "category":  "Bags",
+        "img": "https://img.magnific.com/free-psd/elegant-brown-leather-wallet-classic-accessory_191095-82133.jpg?semt=ais_hybrid&w=740&q=80",
+        "price":  45,
+        "description":  null
+    },
+    {
+        "id":  13,
+        "name":  "Satchel",
+        "category":  "Bags",
+        "img": "https://www.garstin1871.com/cdn/shop/files/green_leather_satchel_navy_duffle_coat.jpg?v=1745867352&width=1946",
+        "price":  120,
+        "description":  null
+    },
+    {
+        "id":  14,
+        "name":  "Briefcase",
+        "category":  "Bags",
+        "img": "https://www.linjer.co/cdn/shop/products/linjer-soft-briefcase-navy-7-lookbook.jpg?v=1526716201&width=3840",
+        "price":  145,
+        "description":  null
+    },
+    {
+        "id":  15,
+        "name":  "Handbag",
+        "category":  "Bags",
+        "img": "https://www.instyle.com/thmb/D126Kix4VTke-J_5ZgdPQtdf4GE=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/InStyleClassicHandbags8x6-d21d5455d1a342928bf83b2be5d5cfc4.jpg",
+        "price":  95,
+        "description":  null
+    },
+    {
+        "id":  16,
+        "name":  "Backbag",
+        "category":  "Bags",
+        "img": "https://m.media-amazon.com/images/I/51Rm8LWwhgL._AC_UY1100_.jpg",
+        "price":  60,
+        "description":  null
+    },
+    {
+        "id":  17,
+        "name":  "school-bag",
+        "category":  "Bags",
+        "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY872CSJCgPGhOD1CpwebqUPvLT0HZLfl9D6jy2qJ3bdPRUecs_9cA91KN&s=10",
+        "price":  35,
+        "description":  null
+    },
+    {
+        "id":  18,
+        "name":  "Suitcase",
+        "category":  "Bags",
+        "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOeEbciSo5i-hmCKrHtcJlcaznhM7T4AFobVoNuYC15R3wMXRwZsH1aUBa&s=10",
+        "price":  180,
+        "description":  null
+    },
+    {
+        "id":  19,
+        "name":  "Mini-bag",
+        "category":  "Bags",
+        "img": "https://www.mytheresa.com/image/1094/1238/100/40/P00704871.jpg",
+        "price":  55,
+        "description":  null
+    },
+    {
+        "id":  20,
+        "name":  "Laptop-bag",
+        "category":  "Bags",
+        "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfuSPE9PL2Gky6pHZqb-UOhjiWBDhLrjbKItwy_re8HjA_2v7Pw7WPNlU&s=10",
+         "price":  75,
+        "description":  null
+    },
+    {
+        "id":  21,
+        "name":  "Literary Fiction",
+        "category":  "Books",
+        "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjoS_UHv3-VkF4TGArbj2pQB8TOiFIO1qR6mnlMx1fOYd6B08x7tEDLMk&s=10",
+        "price":  16.99
+    },
+    {
+        "id":  22,
+        "name":  "Mystery \u0026 Thriller",
+        "category":  "Books",
+        "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRP4yoLZn48X7auK_pjRm-N246gaSBYS4SepnnqwTlhQ&s",
+        "price":  14.99
+    },
+    {
+        "id":  23,
+        "name":  "Science Fiction (Sci-Fi)",
+        "category":  "Books",
+        "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTp69lgmRaJja7vbsTbriisiydymOyprFMoUF9nPG2IXj6tEvXVrU9aeWs&s=10",
+        "price":  17.99
+    },
+    {
+        "id":  24,
+        "name":  "Fantasy",
+        "category":  "Books",
+        "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3ZykQc1ubZLzaadqL3qSXk_k4ooH5CJdizHbS-fjYLJwwMzSXwsmCWX0&s=10",
+        "price":  18.99
+    },
+    {
+        "id":  25,
+        "name":  "Romance",
+        "category":  "Books",
+        "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3D7z-gKS34q_kCf6hHORyr64lfrXuYjoDEp8sKw0yZZl301cssxC_0XQ&s=10",
+        "price":  12.99
+    },
+    {
+        "id":  26,
+        "name":  "Horror",
+        "category":  "Books",
+        "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRDSQkCpwO2-LlcRcJ5mSLJ8FfBHfAcqE64uxSdJywXCwlMvJ3Nn4POo8&s=10",
+        "price":  13.99
+    },
+    {
+        "id":  27,
+        "name":  "Historical Fiction",
+        "category":  "Books",
+        "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZJfH56IfbEkgm56eTHNgy_pF3mon7bLMjxTVxbhrMYzzHyr6XD4DrOTc&s=10",
+        "price":  15.99
+    },
+    {
+        "id":  28,
+        "name":  "Young Adult (YA) \u0026 Children\u0027s",
+        "category":  "Books",
+        "img": "https://m.media-amazon.com/images/I/61EYOycoFnL._AC_UF1000,1000_QL80_.jpg",
+        "price":  12.99
+    },
+    {
+        "id":  29,
+        "name":  "History",
+        "category":  "Books",
+        "img": "https://m.media-amazon.com/images/I/61il+WNtLZL._AC_UF1000,1000_QL80_.jpg",
+        "price":  21.99
+    },
+    {
+        "id":  30,
+        "name":  "Dark psychology",
+        "category":  "Books",
+        "img": "https://m.media-amazon.com/images/I/419P4KQF36S.jpg",
+        "price":  19.99
+    },
+    {
+        "id":  31,
+        "name":  "Rolls-Royce",
+        "category":  "Cars",
+        "img": "https://res.cloudinary.com/unix-center/image/upload/c_limit,dpr_3.0,f_auto,fl_progressive,g_center,h_580,q_75,w_906/nxntdtbsu9htndt172ha.jpg",
+        "price":  25000
+    },
+    {
+        "id":  32,
+        "name":  "Gentley",
+        "category":  "Cars",
+        "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Genty_Akylone_%28cropped%29.jpg/960px-Genty_Akylone_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+        "price":  22000
+    },
+    {
+        "id":  33,
+        "name":  "Ford Mustang",
+        "category":  "Cars",
+        "img": "https://www.usnews.com/object/image/0000019b-0a66-dbed-adff-0a7612800000/2026-ford-mustang-front-angle-view-ak.jpg?update-time=1765406019919&size=responsiveGallery&format=webp",
+        "price":  35000
+    },
+    {
+        "id":  34,
+        "name":  "Mercedes-Benz",
+        "category":  "Cars",
+        "img": "https://i.ytimg.com/vi/0uCzpRL0KHw/sddefault.jpg",
+        "price":  30000
+    },
+    {
+        "id":  35,
+        "name":  "Porsche",
+        "category":  "Cars",
+        "img": "https://stimg.cardekho.com/images/carexteriorimages/630x420/Porsche/911/11757/1762933836560/front-left-side-47.jpg?imwidth=420&impolicy=resize",
+        "price":  30000
+    },
+    {
+        "id":  36,
+        "name":  "Audi",
+        "category":  "Cars",
+        "img": "https://uploads.audi.com/system/production/media/133548/images/2eca5f5c1af5fecb6f2b291edc498f53bbd8f7f1/A264358_web_2880.jpg?1787559999",
+        "price":  30000
+    },
+    {
+        "id":  37,
+        "name":  "Ferrari",
+        "category":  "Cars",
+        "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVOaOhyaF2wCzURFleCUil_6xya2EkCCSSc2Zu2o1sKv1a1rwRQQp9A-E&s=10",
+        "price":  30000
+    },
+    {
+        "id":  38,
+        "name":  "Cadillac",
+        "category":  "Cars",
+        "img": "https://di-uploads-pod47.dealerinspire.com/jimelliscadillac/uploads/2025/07/2025-Cadillac-Escalade-Sport-Platinum-Model-Left.jpg",
+        "price":  30000
+    },
+    {
+        "id":  39,
+        "name":  "Gelik",
+        "category":  "Cars",
+        "img": "https://i.pinimg.com/originals/95/4f/3f/954f3f897f7607d19725839e69e5679d.jpg",
+        "price":  30000
+    },
+    {
+        "id":  40,
+        "name":  "Lamborgini",
+        "category":  "Cars",
+        "img": "https://hips.hearstapps.com/hmg-prod/images/28e295fc-5dfe-4760-818c-2dda03d4599b.jpg?crop=0.710xw:0.599xh;0.133xw,0.269xh&resize=700:*",
+        "price":  30000
+    },
+    {
+        "id":  41,
+        "name":  "T-shirt Calvin Klein",
+        "category":  "Clothes",
+            "img":"https://hips.hearstapps.com/hmg-prod/images/28e295fc-5dfe-4760-818c-2dda03d4599b.jpg?crop=0.710xw:0.599xh;0.133xw,0.269xh&resize=700:*",
+        "price":  200
+    },
+    {
+        "id":  42,
+        "name":  "Jeans",
+        "category":  "Clothes",
+        "img": "https://images.asos-media.com/products/jung-kook-for-calvin-klein-90s-straight-leg-jeans-with-rips-in-blue/210195299-1-blue?$n_640w$&wid=513&fit=constrain",
+        "price":  400
+    },
+    {
+        "id":  43,
+        "name":  "Jacket",
+        "category":  "Clothes",
+        "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsg0TH6EGHNbUmmrdZEyg5T4ACcKVc27kJYtXpO_z2RVWPE9KqlSiuAUtx&s=10",
+        "price":  600
+    },
+    {
+        "id":  44,
+        "name":  "Sneakers Calvin Klein",
+        "category":  "Clothes",
+        "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVMN9TR6o1jwjKqsWQRcQf6VhYoS3GJho_aSKiCRlY7VOiOAvvcON1sZ0&s=10",
+        "price":  200
+    },
+    {
+        "id":  45,
+        "name":  "Hat Calvin Klein",
+        "category":  "Clothes",
+        "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDXSl-XPZs-rg7IP8BZUfcBVeIyf7MQD1grJwupGhfj0_GdT01xQZ-9ysd&s=10",
+        "price":  150
+    },
+    {
+        "id":  46,
+        "name":  "Socks Calvin Klein",
+        "category":  "Clothes",
+        "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFUvA6zTl1U5ZyFz5pdDNYnzWMKq031rjMH1bRFqMDylcNjvUod99Bftdj&s=10",
+        "price":  50
+    },
+    {
+        "id":  47,
+        "name":  "Scarf",
+        "category":  "Clothes",
+        "img": "https://cdn00.nnnow.com/web-images/medium/styles/VCU08X346RT/1769064737090/1.jpg",
+        "price":  70
+    },
+    {
+        "id":  48,
+        "name":  "Gloves",
+        "category":  "Clothes",
+        "img": "https://www.chenshia.co.za/cdn/shop/files/s-pdpxl_3622e1ad-363d-49e0-bbe2-659f108e750d.jpg?v=1779788811",
+        "price":  70
+    },
+    {
+        "id":  49,
+        "name":  "Belt",
+        "category":  "Clothes",
+        "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGP8DWtH_zlH5SgOS9pn4Z-tJQwF3ESH9xyMLYTPctfK6O86ikukPIR0zv&s=10",
+        "price":  30
+    },
+    {
+        "id":  50,
+        "name":  "Sunglasses",
+        "category":  "Clothes",
+        "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4ELXqQlbARGexyroamNA0IGSfwWRAkwxQGlHc3tfF_JCgpodDydfubaQ&s=10",
+        "price":  30
+    },
+    {
+        "id":  51,
+        "name":  "Macbook-air",
+        "category":  "Digital Tools",
+            "img":"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/macbook-neo-color-select-202603-blush-512gb_AV3_FMT_WHH?wid=690&hei=720&fmt=p-jpg&qlt=80&.v=TytZbDBUUnRqRElRcFlBSHpmZVVDNFdhaFd1bmVlZEFaaDd5ZjhzZmNGano5WVNaclpLdmpZNmF3OVJLTjZ1WmlDT1g5d1IyRVdpbEtWVnhXZVFDRjhrbkNzbDZFV3pqbEhtSTI5aUw4bWNQVW5SMnBjaitycVFMWFBnVVNWOHlGUnV4SElHNWROMCtndVdSK0VrT2p3&traceId=1",
+        "price":  999.99,
+        "description":  null
+    },
+    {
+        "id":  52,
+        "name":  "Samsung Galaxy S25 ultra",
+        "category":  "Digital Tools",
+        "img":  "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2025/01/samsung-galaxy-s25-ultra-hands-on-81.jpg?q=49&fit=crop&w=825&dpr=2",
+        "price":  699.99,
+        "description":  null
+    },
+    {
+        "id":  53,
+        "name":  "Tablet",
+        "category":  "Digital Tools",
+        "img":  "https://m.media-amazon.com/images/I/71GS7b4bS7L._AC_UF894,1000_QL80_.jpg",
+        "price":  499.99,
+        "description":  null
+    },
+    {
+        "id":  54,
+        "name":  "Smartwatch",
+        "category":  "Digital Tools",
+        "img":  "https://m.media-amazon.com/images/I/61+wwNBP7aL._AC_UF894,1000_QL80_.jpg",
+        "price":  199.99,
+        "description":  null
+    },
+    {
+        "id":  55,
+        "name":  "Headphones",
+        "category":  "Digital Tools",
+        "img":  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc-83Zi3Dsgz7akXQFEZIsARpIfrKqEIbc-DXTyqKo4gPX0qQfOwHrAxaQ&s=10",
+        "price":  149.99,
+        "description":  null
+    },
+    {
+        "id":  56,
+        "name":  "Camera",
+        "category":  "Digital Tools",
+        "img":  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ81K27VHk27daNrzojEd75xWBtUNw2OEuQKWwhIC7y92PZ20hQV6n-nbvh&s=10",
+        "price":  799.99,
+        "description":  null
+    },
+    {
+        "id":  57,
+        "name":  "Printer",
+        "category":  "Digital Tools",
+        "img":  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdq164vMnaIIiiz7Om8z2FwbmbkRO_Aul4JaXLT2wrSHCmNzSJ1QvHl-kt&s=10",
+        "price":  249.99,
+        "description":  null
+    },
+    {
+        "id":  58,
+        "name":  "Monitor",
+        "category":  "Digital Tools",
+        "img":  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRC10QpU-kuwUblsF9MqR2gG-Me3HP1cHmCujj2KrblvAPuLz7PWXxMpEU&s=10",
+        "price":  10000.99,
+        "description":  null
+    },
+    {
+        "id":  59,
+        "name":  "Keyboard",
+        "category":  "Digital Tools",
+        "img":  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThSc2bKIyoWiAaJJrkiFgF2EsGm1d9QF-_PwyAleV-OQ&s",
+        "price":  99.99,
+        "description":  null
+    },
+    {
+        "id":  60,
+        "name":  "Mouse BT21",
+        "category":  "Digital Tools",
+        "img":  "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/A1wAAOSwBjZnIMtT/$_57.PNG?set_id=880000500F",
+        "price":  49.99,
+        "description":  null
+    },
+    {
+        "id":  61,
+        "name":  "Coca-Cola",
+        "category":  "Drinks",
+        "img":  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUaBK0d9fcvwEr7973UJ8MWcZeVjojSLQFCIj7liSfgXeACFcqQVwjS_c&s=10",
+        "price":  1.99,
+        "description":  null
+    },
+    {
+        "id":  62,
+        "name":  "Pepsi",
+        "category":  "Drinks",
+        "img":  "https://contact.pepsico.com/files/pepsi/documents/1701962330/pepsi_lineup.jpg",
+        "price":  1.89,
+        "description":  null
+    },
+    {
+        "id":  63,
+        "name":  "Sprite",
+        "category":  "Drinks",
+        "img":  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoNhewP-vDMpLEef1O3DdZ_jBOIghdC17rHx9idPVqd9NuYPBwIa0-HhY&s=10",
+        "price":  1.79,
+        "description":  null
+    },
+    {
+        "id":  64,
+        "name":  "Fanta",
+        "category":  "Drinks",
+        "img":  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTkLuYDWyx-EmXSX0057FgPjI7H8HuAQ6MqaR0XZ5evz54t5cHAn7ex8kn&s=10",
+        "price":  1.69,
+        "description":  null
+    },
+    {
+        "id":  65,
+        "name":  "Mountain Dew",
+        "category":  "Drinks",
+        "img":  "https://ir-20.ozone.ru/s3/multimedia-1-s/w500/7757338312.jpg",
+        "price":  1.59,
+        "description":  null
+    },
+    {
+        "id":  66,
+        "name":  "Moxito",
+        "category":  "Drinks",
+        "img":  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGWAw--z4sZ046GAblgG_eOf7wvgCSTzpxNlXrOOdyeJ4vKXs7KbQhzuw&s=10",
+        "price":  1.49,
+        "description":  null
+    },
+    {
+        "id":  67,
+        "name":  "7UP",
+        "category":  "Drinks",
+        "img":  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbyeaTBBALOJAV5t4xJK0-75ZO4qg7lP16bTaYrw5Ht7fUTBEY9YOLUz0&s=10",
+        "price":  1.39,
+        "description":  null
+    },
+    {
+        "id":  68,
+        "name":  "Lipton Iced Tea",
+        "category":  "Drinks",
+        "img":  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKIkH5f0FzL5y3aCjG7KuQ3f3N1rP5ScbFndycbQNdyK2QuFQ3bldh0kY&s=10",
+        "price":  1.29,
+        "description":  null
+    },
+    {
+        "id":  69,
+        "name":  "Chernagolovka",
+        "category":  "Drinks",
+        "img":  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmmCKi5pD_LXBO25j11bHw6-vJvaW2OmByrGuHwwesEQXUdWkglU0VP8Q&s=10",
+        "price":  1.19,
+        "description":  null
+    },
+    {
+        "id":  70,
+        "name":  "Iced Tea",
+        "category":  "Drinks",
+        "img":  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRU7XQVzP3Q-gcWp71Li9Mya3ksFks5kRYOAT72SK_6wyqTRCubt0NFw019&s=10",
+        "price":  1.09,
+        "description":  null
+    },
+    {
+        "id":  71,
+        "name":  "Burger",
+        "category":  "Fast Food",
+            "img":"data:image/jpeg;base64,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",
+        "price":  5.99,
+        "description":  null
+    },
+    {
+        "id":  72,
+        "name":  "Fries",
+        "category":  "Fast Food",
+            "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDEzFqddCj9WL_PwmxW0OY3RLiMizx7ZMjQmU_P7lW1Mb78jfiAUzHbV0&s=10",
+        "price":  2.99,
+        "description":  null
+    },
+    {
+        "id":  73,
+        "name":  "Soda",
+        "category":  "Fast Food",
+            "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUtpblyuBUGAmGumSMvOkF3k2nR-heasUNxiKAPAnnJgWYWd7JYkyX3TWk&s=10",
+        "price":  1.99,
+        "description":  null
+    },
+    {
+        "id":  74,
+        "name":  "Chicken Nuggets",
+        "category":  "Fast Food",
+        "img":  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTloozO6p5192jYFuLw1iDiOVNnev1FODRmiQYPxwv-JurwT2lHlTBNif4&s=10",
+        "price":  4.99,
+        "description":  null
+    },
+    {
+        "id":  75,
+        "name":  "Salad",
+        "category":  "Fast Food",
+        "img":  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt563BPYtavbap_cRnJzK3SrIMfRbCTXapR1KMnIr1UkHgDCgFSKs147aD&s=10",
+        "price":  3.99,
+        "description":  null
+    },
+    {
+        "id":  76,
+        "name":  "Ice Cream",
+        "category":  "Fast Food",
+        "img":  "https://dairyclassics.com/wp-content/uploads/2025/03/bricket.webp",
+        "price":  2.49,
+        "description":  null
+    },
+    {
+        "id":  77,
+        "name":  "Hot Dog",
+        "category":  "Fast Food",
+        "img":  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA2EJFLHoDpZJGwTQLJ32mMJszRdwvpjutJ3S2po9gZuiug6GR2kDWym0&s=10",
+        "price":  3.49,
+        "description":  null
+    },
+    {
+        "id":  78,
+        "name":  "Milkshake",
+        "category":  "Fast Food",
+        "img":  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSvT90RkwhMabQMwhd_CFCM0gcnFE2ZONE4o3J0MRk7hldgQb_qdSi1As&s=10",
+        "price":  3.99,
+        "description":  null
+    },
+    {
+        "id":  79,
+        "name":  "Onion Rings",
+        "category":  "Fast Food",
+        "img":  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6_q78U4cfsguZzON9qSGBuEXyiv0b8XBjthOCnV5QlpBabBXZz0dO6fA&s=10",
+        "price":  2.99,
+        "description":  null
+    },
+    {
+        "id":  80,
+        "name":  "Pizza Slice",
+        "category":  "Fast Food",
+        "img":  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4SBqNuAs_HEJPOcVBVeLbSvLURmReooMkG1owpPo_Qq4RRQhaCopdtD0&s=10",
+        "price":  4.49,
+        "description":  null
+    },
+    {
+        "id":  81,
+        "name":  "Modern Office Chair",
+        "category":  "Furniture",
+            "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5mbCc4fYuyXYW35Ch9Bcay6kpkvLE2bPDpe4tMwgm5rYAB1Q3GNPpwgcK&s=10",
+        "price":  199.99,
+        "description":  null
+    },
+    {
+        "id":  82,
+        "name":  "Wooden Dining Table",
+        "category":  "Furniture",
+            "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4g5LbNDqjinO6drNqCGjuoIYmKPkeOamBoCUe6K2Kuw&s=10",
+        "price":  499.99,
+        "description":  null
+    },
+    {
+        "id":  83,
+        "name":  "Leather Sofa",
+        "category":  "Furniture",
+            "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMHaoE1nlVXxk_lQGfgE3zLwuLY332sEIvksUNwGr-4w&s=10",
+        "price":  899.99,
+        "description":  null
+    },
+    {
+        "id":  84,
+        "name":  "Bookshelf",
+        "category":  "Furniture",
+            "img":"https://m.media-amazon.com/images/I/71bU11ixVaL.jpg",
+        "price":  149.99,
+        "description":  null
+    },
+    {
+        "id":  85,
+        "name":  "Bed Frame",
+        "category":  "Furniture",
+            "img":"https://cdn.dafna.uz/products/1753081721.webp",
+        "price":  299.99,
+        "description":  null
+    },
+    {
+        "id":  86,
+        "name":  "Coffee Table",
+        "category":  "Furniture",
+            "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRg7Ue-0iOMapMnKBF8b_esYG_WE80WRF7Rmar6FqfgAA&s=10",
+        "price":  129.99,
+        "description":  null
+    },
+    {
+        "id":  87,
+        "name":  "Wardrobe",
+        "category":  "Furniture",
+            "img":"https://www.ikea.com/gb/en/images/products/radmansoe-wardrobe-brown-walnut-effect__1515835_pe1011634_s5.jpg?f=s",
+        "price":  399.99,
+        "description":  null
+    },
+    {
+        "id":  88,
+        "name":  "Nightstand",
+        "category":  "Furniture",
+            "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkI2bN3lAPG11uJXubHds4cn_wi3Gec6LKSjfmsvDkNSMB-4MZKLNBcx9I&s=10",
+        "price":  89.99,
+        "description":  null
+    },
+    {
+        "id":  89,
+        "name":  "Recliner Chair",
+        "category":  "Furniture",
+            "img":"https://torqueindia.co/cdn/shop/files/ChatGPTImageFeb23_2026_01_14_47PM.png?v=1772022235",
+        "price":  299.99,
+        "description":  null
+    },
+    {
+        "id":  90,
+        "name":  "TV Stand",
+        "category":  "Furniture",
+            "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-czwAGSZReFhq6ovYBlufUiA9YL52vs50cOtpt8bOvWJ6yzzmqKl9AgM&s=10",
+        "price":  199.99,
+        "description":  null
+    },
+    {
+        "id":  91,
+        "name":  "Eggs",
+        "category":  "Groceries",
+            "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEa0Rj5IgPZQ9OBIEjH6U1mU3NhbKOk1OeWRl0Yo93fV7jqJMzgOif_xFR&s=10",
+        "price":  35,
+        "description":  null
+    },
+    {
+        "id":  92,
+        "name":  "Yogurt",
+        "category":  "Groceries",
+            "img":"https://scontent.ftas2-1.fna.fbcdn.net/v/t1.6435-9/118889676_2654811571502939_8056292645395303649_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s1080x1080&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=vx22qNYyjuoQ7kNvwFErLU0&_nc_oc=AdqAjxK2qrKstOLAmcGOgS8tWRE_iKyDPLGBUUvQ8zVNi_4b6wbUFkUPP5LJ2h-zHww&_nc_zt=23&_nc_ht=scontent.ftas2-1.fna&_nc_gid=NyQfcChxti0ReVf9HlEuvw&_nc_ss=7b389&oh=00_AQUGleKDjwk0SPkYAd3hn-YoUdP6mBM8pXGj4ksfxRzciA&oe=6B38C97C",
+        "price":  20,
+        "description":  null
+    },
+    {
+        "id":  93,
+        "name":  "Apples",
+        "category":  "Groceries",
+            "img":"https://www.abelandcole.co.uk/_next/image?url=https%3A%2F%2Fwww.abelandcole.co.uk%2Fmedia%2F2529_54399_m.jpg&w=3840&q=75",
+        "price":  15,
+        "description":  null
+    },
+    {
+        "id":  94,
+        "name":  "Potato",
+        "category":  "Groceries",
+            "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbLvyW4328eJzY39uEXjPKFd_-2SovxV07fYMKe3eCmw&s",
+        "price":  5,
+        "description":  null
+    },
+    {
+        "id":  95,
+        "name":  "Rice",
+        "category":  "Groceries",
+            "img":"https://cdn.britannica.com/17/176517-050-6F2B774A/Pile-uncooked-rice-grains-Oryza-sativa.jpg",
+        "price":  55,
+        "description":  null
+    },
+    {
+        "id":  96,
+        "name":  "Spinach",
+        "category":  "Groceries",
+            "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRigtvtgQLcKZfZy0y0V_QIwVFyf6GIlT6wSom8GGzLVzMiooVqHZDnkk&s=10",
+        "price":  25,
+        "description":  null
+    },
+    {
+        "id":  97,
+        "name":  "Bread",
+        "category":  "Groceries",
+            "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTnW-OFLk8SzV-FCEz_eRvqsLxglRI4W4g-EGOqzXmdinGm9cxS1nhs-k&s=10",
+        "price":  20,
+        "description":  null
+    },
+    {
+        "id":  98,
+        "name":  "Cheese",
+        "category":  "Groceries",
+            "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPtzOQi-zJ652qZBPaQLAJgO8zUb8Yj3sAVDyvbPpRbfL3GSaZUfM4jY1h&s=10",
+        "price":  105,
+        "description":  null
+    },
+    {
+        "id":  99,
+        "name":  "Banana",
+        "category":  "Groceries",
+            "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUZEhkfuzYmGCW2bIoz7hQrPC0M2OvP0xiJhgNZKUlM_yKq8oU0f2xiqM&s=10",
+        "price":  20,
+        "description":  null
+    },
+    {
+        "id":  100,
+        "name":  "Broccoli",
+        "category":  "Groceries",
+            "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGc96AhE2xxtrW51mZ3Qahh4lI-t5YIDLEKw3e9SRbanrl1f_DAY_0IGY&s=10",
+        "price":  36,
+        "description":  null
+    },
+    {
+        "id":  101,
+        "name":  "Beef",
+        "category":  "Meat",
+            "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDbs3DRRSsmOndFRwtG8rhohkUTKIQGqnOag5Fbhevv5rOXRt06rFWjSSo&s=10",
+        "price":  10,
+        "description":  null
+    },
+    {
+        "id":  102,
+        "name":  "Chicken",
+        "category":  "Meat",
+            "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzsLufpnaL5v4xxzib_hh3BU3DcWfE49NWUnV9j9m_2lvdTO1QlqyUHLo&s=10",
+        "price":  8,
+        "description":  null
+    },
+    {
+        "id":  103,
+        "name":  "Lamb leg steak",
+        "category":  "Meat",
+            "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiTifTCR1_SsDbegconvaPC5BK7FFTSyTEYPeTUahl1w&s=10",
+        "price":  9,
+        "description":  null
+    },
+    {
+        "id":  104,
+        "name":  "Lamb-leg [whole]",
+        "category":  "Meat",
+            "img":"https://farmfreshdirect.co.nz/cdn/shop/files/icon_webp-512-512-true-374ef5ff7914eab89a93602890f5cf0d.webp?v=1744474866",
+        "price":  12,
+        "description":  null
+    },
+    {
+        "id":  105,
+        "name":  "Turkey",
+        "category":  "Meat",
+            "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOaE8WhS8A0ZZe2-i5mJ0EDXeL5DK9OZJoQUFfmcevDQ&s=10",
+        "price":  11,
+        "description":  null
+    },
+    {
+        "id":  106,
+        "name":  "Rack of lamb",
+        "category":  "Meat",
+            "img":"https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/r_8/c_limit,w_3840/v1/dxp-images/oscarmayer/products/00044700064375-smoked-lean-white-turkey-sliced-deli-meat/marketing-view-color-front_content-hub-12420553_9647fc145b03445bb1216ece3323c1b4?_a=BAVMn6ID0",
+        "price":  14,
+        "description":  null
+    },
+    {
+        "id":  107,
+        "name":  "Lamb neck",
+        "category":  "Meat",
+            "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxALzp4NMnO_coGxS_SzqkZemkmsghm46Xv7J3DpIKDtom9TPHLbAVnLE&s=10",
+        "price":  13,
+        "description":  null
+    },
+    {
+        "id":  108,
+        "name":  "Lamb liver",
+        "category":  "Meat",
+            "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvRsjq5PDNe4AdMaa_dwtNqMpB2yCGmAbnKh3KnBCS6DjbYTQ-Lks_LjhM&s=10",
+        "price":  15,
+        "description":  null
+    },
+    {
+        "id":  109,
+        "name":  "Rabbit",
+        "category":  "Meat",
+            "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReQsxVK-qBM62sNQDbJG6Mk6BFCgjmj6OecB4CC3m4ps-_bQnjaGz-1PE&s=10",
+        "price":  16,
+        "description":  null
+    },
+    {
+        "id":  110,
+        "name":  "Chicken wings",
+        "category":  "Meat",
+            "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSquqAjnOLpVutm2lJf7gyScuiyDzsG6jSl9gms4lGjRkU4iFq_8ejsqFo&s=10",
+        "price":  20,
+        "description":  null
+    },
+    {
+        "id":  111,
+        "name":  "React Basics",
+        "category":  "Online Lessons",
+            "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMbsoDAun-7SQIxaienYCE2Sr8puLwLg11iL8r8eq86-C_AzXimYkuaAo&s=10",
+        "price":  49.99,
+        "description":  null,
+         "duration":  null,
+        "level":  null
+    },
+    {
+        "id":  112,
+        "name":  "Advanced React Patterns",
+        "category":  "Online Lessons",
+            "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShKOvdEnlT6FErS7Scye3f4N27IXXAXkPSpW0aANQ-BILKKSxRHgKKGkQ&s=10",
+        "price":  79.99,
+        "description":  null,
+        "instructor":  null,
+        "duration":  null,
+        "level":  null
+    },
+        
+    {
+        "id":  113,
+        "name":  "React with TypeScript",
+        "category":  "Online Lessons",
+            "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKRzulbLbIryFx-XUPEDGNzdnu9_hXriHWAOsx00EP6UiPspwOMlHliz4H&s=10",
+        "price":  69.99,
+        "description":  null,
+        "instructor":  null,
+        "duration":  null,
+        "level":  null
+    },
+    {
+        "id":  114,
+        "name":  "State Management with Redux",
+        "category":  "Online Lessons",
+            "img":"https://m.media-amazon.com/images/I/618794w5BXL._UF1000,1000_QL80_.jpg",
+        "price":  59.99,
+        "description":  null,
+        "instructor":  null,
+        "duration":  null,
+        "level":  null
+    },
+    {
+        "id":  115,
+        "name":  "React Hooks in Depth",
+        "category":  "Online Lessons",
+            "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYq_YNXh7yY8_cCfmWzfEeWXtdw4atKTeplP9t4hi9SonFVMC8lSebfvU&s=10",
+        "price":  39.99,
+        "description":  null,
+        "instructor":  null,
+        "duration":  null,
+        "level":  null
+    },
+    {
+        "id":  116,
+        "name":  "Building React Applications",
+        "category":  "Online Lessons",
+            "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7dyDB0cGWTilwOEA98I3igzR-DaGDeXCqMmuEJqnvD6gcKbV6ZvL3R0s&s=10",
+        "price":  89.99,
+        "description":  null,
+        "instructor":  null,
+        "duration":  null,
+        "level":  null
+    },
+    {
+        "id":  117,
+        "name":  "React Performance Optimization",
+        "category":  "Online Lessons",
+            "img":"https://d2ms8rpfqc4h24.cloudfront.net/React_Performance_Optimization_Techniques_0bf4828f5a.jpg",
+        "price":  69.99,
+        "description":  null,
+        "instructor":  null,
+        "duration":  null,
+        "level":  null
+    },
+    {
+        "id":  118,
+        "name":  "Testing React Applications",
+        "category":  "Online Lessons",
+            "img":" https://images.prismic.io/turing/65a53d997a5e8b1120d588ad_React_app_testing_method_da2276ba62.webp?auto=format,compress",
+        "price":  64.99,
+        "description":  null,
+        "instructor":  null,
+        "duration":  null,
+        "level":  null
+    },
+    {
+        "id":  119,
+        "name":  "React Router and Navigation",
+        "category":  "Online Lessons",
+            "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSk3UCLusIzsOKuhgBb5nCZ-Rednb3a1FuzjVg81iL5lBstyDqod9mTE4Wr&s=10",
+        "price":  44.99,
+        "description":  null,
+        "instructor":  null,
+        "duration":  null,
+        "level":  null
+    },
+    {
+        "id":  120,
+        "name":  "React and GraphQL",
+        "category":  "Online Lessons",
+            "img":"https://miro.medium.com/v2/resize:fit:1400/1*hJXPUz1IXlfOIKCPC9sCZA.jpeg",
+        "price":  74.99,
+        "description":  null,
+        "instructor":  null,
+        "duration":  null,
+        "level":  null
+    },
+    {
+        "id":  121,
+        "name":  "iPhone 18",
+        "category":  "Phones",
+            "img":"https://www.apple.com/newsroom/images/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/geo/Apple-iPhone-18-Pro-2up-Geo-260909_inline.jpg.large.jpg",
+        "price":  799
+    },
+    {
+        "id":  122,
+        "name":  "Galaxy S25 ultra",
+        "category":  "Phones",
+            "img":"https://images.uzum.uz/crav72s2gps3jqbes5gg/t_product_540_high.jpg",
+        "price":  699
+    },
+    {
+        "id":  123,
+        "name":  "Pixel 6",
+        "category":  "Phones",
+            "img":"https://media.wired.com/photos/616e0b46436c4f5f5e47d166/4:3/w_1967,h_1475,c_limit/Gear-Google-Pixel-6-top.jpg",
+        "price":  599
+    },
+    {
+        "id":  124,
+        "name":  "OnePlus 9",
+        "category":  "Phones",
+            "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc6kJnOtnyvYh_mUsUE4dp7Q46mn187MU36D9Ek1VpGaP8vGMz1OpncsE&s=10",
+        "price":  729
+    },
+    {
+        "id":  125,
+        "name":  "Xperia 1 III",
+        "category":  "Phones",
+            "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStGZ_LEBX380RAl0BBakKRc782N3N2MWcv9EaaPUqQfkgpxhohjW3IB9JE&s=10",
+        "price":  1199
+    },
+    {
+        "id":  126,
+        "name":  "Mi 11",
+        "category":  "Phones",
+            "img":"https://down-ph.img.susercontent.com/file/cn-11134207-7r98o-lq25cx8qycygf3",
+        "price":  749
+    },
+    {
+        "id":  127,
+        "name":  "Moto G Power",
+        "category":  "Phones",
+            "img":"https://cdn.etoren.com/upload/images/0.45285300_1766023044_motorola-moto-g-power-2026-5g-128gb-pantone-pure-cashmere-8gb-ram.jpg",
+        "price":  249
+    },
+    {
+        "id":  128,
+        "name":  "Nokia G20",
+        "category":  "Phones",
+            "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT26JpsJ46KtRVtS_Ce2uqWYMwMJ_nkFBCSprN3apJWZMqoEm17R-Ez4eg&s=10",
+        "price":  199
+    },
+    {
+        "id":  129,
+        "name":  "Oppo Find X3 Pro",
+        "category":  "Phones",
+            "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9-Bg7JLTEaKBScLhta7rfWrbnkVoGZDiJNdMMaz_apEf2yNmvO0NrUWhz&s=10",
+        "price":  1149
+    },
+    {
+        "id":  130,
+        "name":  "Vivo X60 Pro",
+        "category":  "Phones",
+            "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJoxWnJHYS-QyNDXw6T3rRIsZxm1LBvOYMbOQvpqDv9NAD5S4orrN89hc&s=10",
+        "price":  799
+    },
+    {
+        "id":  131,
+        "name":  "Buldak Ramen Carbonara",
+        "category":  "Ramen",
+            "img":"https://cdn.buldak.com/images/1757048610188-6_Buldak%20Spicy%20Ramen%20Carbonara.png?w=1200&q=80&fit=contain",
+        "price":  3.99,
+        "description":  null
+    },
+    {
+        "id":  132,
+        "name":  "Buldak Ramen Cheese",
+        "category":  "Ramen",
+            "img":"https://cdn.buldak.com/images/1779211691478-eu-pouch-noodles-product-buldak-ramen-cheese_20260519192809.png?w=1200&q=80&fit=contain",
+        "price":  3.99,
+        "description":  null
+    },
+    {
+        "id":  133,
+        "name":  "Buldak Ramen Original",
+        "category":  "Ramen",
+            "img":"https://cdn.buldak.com/images/1757048482226-5_Buldak%20Spicy_Ramen_Original.png?w=1200&q=80&fit=contain",
+        "price":  3.99,
+        "description":  null
+    },
+    {
+        "id":  134,
+        "name":  "Buldak Ramen Spicy",
+        "category":  "Ramen",
+            "img":"https://cdn.buldak.com/images/1779974662945-ae-pouch-noodles-product-buldak-ramen-3x_20260528222421.png",
+        "price":  3.99,
+        "description":  null
+    },
+    {
+        "id":  135,
+        "name":  "Buldak Ramen Jjajang",
+        "category":  "Ramen",
+            "img":"https://cdn.buldak.com/images/1757486558297-9.%20Buldak%20Jjajang.png?w=1080&q=80&fit=contain",
+        "price":  3.99,
+        "description":  null
+    },
+    {
+        "id":  136,
+        "name":  "Buldak Ramen Curry",
+        "category":  "Ramen",
+            "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwxa7oyFNKOywWgo2_ZxFPGyKfSsMVPCEjhSHkcCTCy05Eg2UGq-EwFsc&s=10",   
+        "price":  3.99,
+        "description":  null
+    },
+    {
+        "id":  137,
+        "name":  "Buldak Ramen Mala",
+        "category":  "Ramen",
+            "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyWOgmik4u2HwCfdEumsRYybokzI8zznvnTRkOUJPWAA6su034CO8ajfyx&s=10",   
+        "price":  3.99,
+        "description":  null
+    },
+    {
+        "id":  138,
+        "name":  "Buldak Ramen Kimchi",
+        "category":  "Ramen",
+            "img":"https://images.mango-prod.siammakro.cloud/product-images/261935764967577-30373706-a8d1-4001-b57e-d1bb9a7e4e54.jpeg",   
+        "price":  3.99,
+        "description":  null
+    },
+    {
+        "id": 139,
+        "name": "Buldak Ramen Seafood",
+        "category": "Ramen",
+        "img": "https://m.media-amazon.com/images/I/61PYUL3jQNL._AC_UF894,1000_QL80_.jpg",
+        "price": 3.99,
+        "description": null
+    },
+    {
+        "id": 140,
+        "name": "Buldak Ramen Tteokbokki",
+        "category": "Ramen",
+        "img": "https://snackaffair.com.au/wp-content/uploads/2019/11/Samyang-Buldak-tteokbokki-carbonara.jpg",
+        "price": 3.99,
+        "description": null
+    },
+    {
+        "id": 141,
+        "name": "Running Shoes",
+        "category": "Shoes",
+        "img": "https://static.nike.com/a/images/t_web_pdp_936_v2/f_auto,u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/0bbd7007-657e-41bb-9f87-446ad7c8265c/W+NIKE+QUEST+7.png",
+        "price": 129.99,
+        "description": null
+    },
+    {
+        "id": 142,
+        "name": "Basketball Shoes",
+        "category": "Shoes",
+        "img": "https://blog.finishline.com/wp-content/uploads/2021/02/How_To_Buy_Choose_Basketball_Shoes.jpg",
+        "price": 149.99,
+        "description": null
+    },
+    {
+        "id": 143,
+        "name": "Casual Sneakers",
+        "category": "Shoes",
+        "img": "https://cdn.sportscape.group/media/catalog/product/cache/1/image/800x800/040ec09b1e35df139433887a97daa66f/P/u/Puma_Jun24-397447-07_3.webp",
+        "price": 89.99,
+        "description": null
+    },
+    {
+        "id": 144,
+        "name": "kitten-heels",
+        "category": "Shoes",
+        "img": "https://dnlc2p0nyuqvz.cloudfront.net/productImages/5caca7a2-4f28-40b8-98bc-55c7b4ae2062",
+        "price": 179.99,
+        "description": null
+    },
+    {
+        "id": 145,
+        "name": "high-heels",
+        "category": "Shoes",
+        "img": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/33699456_fpx.tif",
+        "price": 119.99,
+        "description": null
+    },
+    {
+        "id": 146,
+        "name": "Chic spring heels",
+        "category": "Shoes",
+        "img": "https://img.ltwebstatic.com/v4/j/pi/2026/04/13/ce/17760640589c08ade209b061a8568794e6d892ac59_thumbnail_750x999.webp",
+        "price": 139.99,
+        "description": null
+    },
+    {
+        "id": 147,
+        "name": "Cross Training Shoes",
+        "category": "Shoes",
+        "img": "https://www.reebok.com/cdn/shop/files/100272099_FLT_eCom_bixv5p.jpg?v=1792845343&width=800",
+        "price": 109.99,
+        "description": null
+    },
+    {
+        "id": 148,
+        "name": "Slip-On Shoes",
+        "category": "Shoes",
+        "img": "https://images.journeys.com/images/products/1_43045_FS_HERO.JPG",
+        "price": 69.99,
+        "description": null
+    },
+    {
+        "id": 149,
+        "name": "Trail Running Shoes",
+        "category": "Shoes",
+        "img": "https://images.ctfassets.net/7iktyqnb7v9e/3nc2rltSHhnmzxz0wITdGq/1952ed59801de9ff6a7a2b7dac055f60/FW26_ECOM_TRAILRUNNING_HP_1166x1653px_3.jpg",
+        "price": 159.99,
+        "description": null
+    },
+
+    {
+        "id": 150,
+        "name": "Skateboarding Shoes",
+        "category": "Shoes",
+        "img": "https://thevinessupply.co/cdn/shop/files/dc-js2-skate-shoes-black-white-gum-1245722863.jpg?v=1782214463&width=1200",
+        "price": 99.99,
+        "description": null
+    },
+    {
+        "id": 151,
+        "name": "Hydrating Face Cream",
+        "category": "Skincare Products",
+        "img": "https://skinmedshop.co.uk/cdn/shop/files/Hydratime-Plus_-_GEMINI_-_OCT25.png?v=1759415359",
+        "price": 29.99,
+        "description": null
+    },
+    {
+        "id": 152,
+        "name": "Vitamin C Serum",
+        "category": "Skincare Products",
+        "img": "https://cdn.shopify.com/s/files/1/2537/6576/files/Brighten_collection2_eb3476ad-f62a-4c57-90ac-701f893862ce.png",
+        "price": 39.99,
+        "description": null
+    },
+    {
+        "id": 153,
+        "name": "Gentle Exfoliating Scrub",
+        "category": "Skincare Products",
+        "img": "https://ohlolly.com/cdn/shop/files/PuritoOat-inGentleExfoliatingFaceCleanser_2.jpg?v=1754355201&width=1200",
+        "price": 24.99,
+        "description": null
+    },
+    {
+        "id": 154,
+        "name": "Soothing Aloe Vera Gel",
+        "category": "Skincare Products",
+        "img": "https://m.media-amazon.com/images/I/611L+FAbmLL._AC_UF1000,1000_QL80_.jpg",
+        "price": 19.99,
+        "description": null
+    },
+    {
+        "id": 155,
+        "name": "Anti-Aging Night Cream",
+        "category": "Skincare Products",
+        "img": "https://www.bointernational.net/wp-content/uploads/2022/11/Private-Label-Anti-Ageing-Night-Cream.jpg",
+        "price": 49.99,
+        "description": null
+    },
+    {
+        "id": 156,
+        "name": "SPF 50 Sunscreen Lotion",
+        "category": "Skincare Products",
+        "img": "https://www.skinfactor.pk/cdn/shop/files/SkinFactor-SPF-50_1024x1024.jpg?v=1771947486",
+        "price": 34.99,
+        "description": null
+    },
+    {
+        "id": 157,
+        "name": "Hydrating Lip Balm Kiko",
+        "category": "Skincare Products",
+        "img": "https://media.azadea.com/i/davinci/90_KM000000656B__9001_001__101__01?$prd_medium$&fmt=auto",
+        "price": 9.99,
+        "description": null
+    },
+    {
+        "id": 158,
+        "name": "Revitalizing Eye Cream",
+        "category": "Skincare Products",
+        "img": "https://anua.com/cdn/shop/files/anua-us-moisturizer-retinol-0-1-caffeine-revitalizing-eye-cream-1161173265.jpg?v=1746612824&width=2000",
+        "price": 29.99,
+        "description": null
+    },
+    {
+        "id": 159,
+        "name": "Deep Cleansing Face Mask",
+        "category": "Skincare Products",
+        "img": "https://www.superdrug.com/medias/prd-front-mp-00009496-600x600?context=bWFzdGVyfHByZC1pbWFnZXN8NjQ5OTV8aW1hZ2UvanBlZ3xhRGMxTDJnM1pTODVOVE0yTkRrNU1EVTJOamN3TDNCeVpDMW1jbTl1ZEMxdGNDMHdNREF3T1RRNU5sODJNREI0TmpBd3xkYWJmY2VhZmVjYTYxMGQzNjI5YjEzN2M4MGIxNjVhYTFhNGRmOGMyYzY4OGQ0MTA3NmIxZTNmZWJjMjYwMTky",
+        "price": 19.99,
+        "description": null
+    },
+    {
+        "id": 160,
+        "name": "Nourishing Hair Oil",
+        "category": "Skincare Products",
+        "img": "https://www.oribe.com/cdn/shop/files/400270-3.jpg?v=1793109281&width=3840",
+        "price": 24.99,
+        "description": null
+    },
+    {
+        "id": 161,
+        "name": "Lays-Chips",
+        "category": "Snacks",
+        "img": "https://www.tastingtable.com/img/gallery/20-lays-potato-chip-flavors-ranked/intro-1684954432.jpg",
+        "price": 2.5
+    },
+    {
+        "id": 162,
+        "name": "Doritos",
+        "category": "Snacks",
+        "img": "https://www.kroger.com/product/images/xlarge/front/0002840077059",
+        "price": 3
+    },
+    {
+        "id": 163,
+        "name": "Pringles",
+        "category": "Snacks",
+        "img": "https://www.tasteofhome.com/wp-content/uploads/2019/05/IMG_20190514_131707.jpg",
+        "price": 4
+    },
+    {
+        "id": 164,
+        "name": "Cheetos",
+        "category": "Snacks",
+        "img": "https://hips.hearstapps.com/hmg-prod/images/25-del-feature-cheetos-r1-679d38bd569b7.jpg?crop=0.6666666666666666xw:1xh;center,top&resize=1200:*",
+        "price": 2
+    },
+    {
+        "id": 165,
+        "name": "Pishloqli tayoqchalar",
+        "category": "Snacks",
+        "img": "https://havasfood.uz/wp-content/uploads/2020/12/scale_1200-688x412.jpg",
+        "price": 15.5
+    },
+    {
+        "id": 166,
+        "name": "Cheers",
+        "category": "Snacks",
+        "img": "https://bozorcom.ams3.cdn.digitaloceanspaces.com/media/products/617118/cheers_chips_130_gr_smetana_i_zelen.png",
+        "price": 2.5
+    },
+    {
+        "id": 167,
+        "name": "qurt-Ermak",
+        "category": "Snacks",
+        "img": "https://ermak.uz/media/products/47%D0%B3%D1%80_%D0%BA%D1%80%D1%83%D0%B3%D0%BB%D1%8B%D0%B9_%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D0%BA.jpg",
+        "price": 3
+    },
+    {
+        "id": 168,
+        "name": "Marmelad",
+        "category": "Snacks",
+        "img": "https://images.uzum.uz/cmt3if3ifoubkc6q3u70/t_product_540_high.jpg",
+        "price": 1.5
+    },
+    {
+        "id": 169,
+        "name": "Yashkino Crossant",
+        "category": "Snacks",
+        "img": "https://cdn-irec.r-99.com/sites/default/files/imagecache/copyright/user-images/247671/tDAmyTeLp5CxI3Qxdj3A.jpg",
+        "price": 2
+    },
+    {
+        "id": 170,
+        "name": "Ermak Pista [tuzli]",
+        "category": "Snacks",
+        "img": "https://ermak.uz/media/products/200_g_qora_pista_tuz.jpg",
+        "price": 5
+    },
+    {
+        "id": 171,
+        "name": "Pen",
+        "category": "Stationery",
+        "img": "https://cross.com/cdn/shop/files/vbcxgsk9btyrr8t27rtl_1_5.jpg?v=1737659791&width=1445",
+        "price": 1.5
+    },
+    {
+        "id": 172,
+        "name": "Notebook",
+        "category": "Stationery",
+        "img": "https://03.cdn37.se/OWb/images/2.109767/notebook-wire-o-dusty-pink.jpeg",
+        "price": 3
+    },
+    {
+        "id": 173,
+        "name": "Eraser",
+        "category": "Stationery",
+        "img": "https://cld-assets.dick-blick.com/image/upload/f_auto/q_auto/v1748541683/21536-group3ww-l.jpg",
+        "price": 0.5
+    },
+    {
+        "id": 174,
+        "name": "Pencil",
+        "category": "Stationery",
+        "img": "https://upload.jaknot.com/2021/08/images/products/49f332/original/mrooful-pensil-mekanik-mechanical-pencil-2b-2mm-12-isi-mr02b.jpg",
+        "price": 0.75
+    },
+    {
+        "id": 175,
+        "name": "Ruler",
+        "category": "Stationery",
+        "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJNBauCyMAqBmTt2tMQsJdXXEJtAt1FVRu0Oj6tS_TNw&s=10",
+        "price": 2
+    },
+   
+    {
+        "id": 176,
+        "name": "Highlighter",
+        "category": "Stationery",
+        "img": "https://i.ebayimg.com/images/g/j9sAAOSwWqNbBB6F/s-l1200.jpg",
+        "price": 1.25
+    },
+    {
+        "id": 177,
+        "name": "Stapler",
+        "category": "Stationery",
+        "img": "https://www.deliworld.com/uploads/image/20250411/deli-em416-effortless-stapler-pink.webp",
+        "price": 5
+    },
+    {
+        "id": 178,
+        "name": "Paper Clips",
+        "category": "Stationery",
+        "img": "https://arbolistradingco.com/cdn/shop/files/FaultlessClipPHotoforShopify.jpg?v=1777060082",
+        "price": 0.1
+    },
+    {
+        "id": 179,
+        "name": "Glue Stick",
+        "category": "Stationery",
+        "img": "https://brightschoolkits.shop/cdn/shop/files/Elmer_s_Disappearing_Purple_.21oz_Glue_Stick.jpg?v=1700335324&width=1946",
+        "price": 1
+    },
+    {
+        "id": 180,
+        "name": "Scissors",
+        "category": "Stationery",
+        "img": "https://www.giftoo.in/cdn/shop/files/ReturnGift.png?v=1778062607&width=1946",
+        "price": 3.5
+    },
+    {
+        "id": 181,
+        "name": "Chocolate Cake",
+        "category": "Sweets",
+        "img": "https://bluebowlrecipes.com/wp-content/uploads/2023/08/chocolate-truffle-cake-8844.jpg",
+        "price": 5.99,
+        "description": null
+    },
+    {
+        "id": 182,
+        "name": "Vanilla Cupcake",
+        "category": "Sweets",
+        "img": "https://sugarandsparrow.s3.us-west-2.amazonaws.com/flour/wp-content/uploads/2018/08/17203942/Vanilla-Cupcakes-Recipe-3.jpg",
+        "price": 2.99,
+        "description": null
+    },
+    {
+        "id": 183,
+        "name": "Strawberry Cheesecake",
+        "category": "Sweets",
+        "img": "https://sugargeekshow.com/wp-content/uploads/2025/01/strawberry_cheesecake_featured.jpg",
+        "price": 6.99,
+        "description": null
+    },
+    {
+        "id": 184,
+        "name": "Lemon Tart",
+        "category": "Sweets",
+        "img": "https://addictedtodates.com/wp-content/uploads/2023/03/lemon-tartlets.jpg",
+        "price": 4.99,
+        "description": null
+    },
+    {
+        "id": 185,
+        "name": "Macarons",
+        "category": "Sweets",
+        "img": "https://assets.tmecosys.com/image/upload/t_web_rdp_recipe_584x480_1_5x/img/recipe/ras/Assets/d24bc1467e05dd7aa8e5483d41aeb903/Derivates/3065ece4b8a48474eba5c13fc7fc2ac5f84831da.jpg",
+        "price": 1.5,
+        "description": null
+    },
+    {
+        "id": 186,
+        "name": "Tiramisu",
+        "category": "Sweets",
+        "img": "https://www.gzrecipes.com/content/uploads/sites/2/2025/10/tiramisu-pasteurized-eggs.jpg",
+        "price": 5.5,
+        "description": null
+    },
+    {
+        "id": 187,
+        "name": "Carrot Cake",
+        "category": "Sweets",
+        "img": "https://vikalinka.com/wp-content/uploads/2022/03/Carrot-Cake-14-Edit.jpg",
+        "price": 4.99,
+        "description": null
+    },
+    {
+        "id": 188,
+        "name": "Pecan Pie",
+        "category": "Sweets",
+        "img": "https://sallysbakingaddiction.com/wp-content/uploads/2017/10/dark-chocolate-pecan-pie.jpg",
+        "price": 5.99,
+        "description": null
+    },
+    {
+        "id": 189,
+        "name": "Chocolate Chip Cookies",
+        "category": "Sweets",
+        "img": "https://thedefineddish.com/wp-content/uploads/2022/07/Perfect-Paleo-Chocolate-Chip-Cookies-4-scaled.jpg",
+        "price": 1.99,
+        "description": null
+    },
+    {
+        "id": 190,
+        "name": "Fruit Tart",
+        "category": "Sweets",
+        "img": "https://edibletimes.com/wp-content/uploads/2026/04/fruit-tart-recipe_2026.jpg",
+        "price": 6.5,
+        "description": null
+    },
+    {
+        "id": 191,
+        "name": "Teddy Bear",
+        "category": "Stuffed Animals",
+        "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8WBwPgYb_muWWGnOHhQ447ILK396nIyEqLjCzoa0lNg&s=10",
+        "price": 19.99
+    },
+    {
+        "id": 192,
+        "name": "Lego Set",
+        "category": "Building Blocks",
+        "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWzQ7rb2VntChR0ywxSkEGVd8p-ruOycjw1mTXSxfDVA&s=10",
+        "price": 49.99
+    },
+    {
+        "id": 193,
+        "name": "Action Figure",
+        "category": "Action Figures",
+        "img": "https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/original/1DOVFPMA5-product.jpeg",
+        "price": 14.99
+    },
+    {
+        "id": 194,
+        "name": "Dollhouse",
+        "category": "Dolls",
+        "img": "https://www.robotimeonline.com/cdn/shop/files/81CabvNJHZL.jpg?v=1732265751&width=2048",
+        "price": 79.99
+    },
+    {
+        "id": 195,
+        "name": "Puzzle",
+        "category": "Puzzles",
+        "img": "https://m.media-amazon.com/images/I/61PlUpMFbvL._AC_UF894,1000_QL80_.jpg",
+        "price": 9.99
+    },
+    {
+        "id": 196,
+        "name": "Remote Control Car",
+        "category": "Remote Control Toys",
+        "img": "https://m.media-amazon.com/images/I/710jkrAbLhL._AC_UF1000,1000_QL80_.jpg",
+        "price": 29.99
+    },
+    {
+        "id": 197,
+        "name": "Board Game",
+        "category": "Board Games",
+        "img": "https://cdn.schoolspecialty.com/c9dd9c7d-5270-4c41-adb4-b0f001793f81/1389145_JPG%20Output.jpg?width=700&height=700&fit=bounds&canvas=700,700&bg-color=ffffff",
+        "price": 24.99
+    },
+    {
+        "id": 198,
+        "name": "Stuffed Animal",
+        "category": "Stuffed Animals",
+        "img": "https://i5.walmartimages.com/asr/ac70864d-abe6-4ced-b88e-b351874bc370.2a6eb0a5a4cfdb7cc0379d013b844b73.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF",
+        "price": 14.99
+    },
+    {
+        "id": 199,
+        "name": "Play-Doh Set",
+        "category": "Arts and Crafts",
+        "img": "https://target.scene7.com/is/image/Target/GUEST_275471fd-b27e-4c50-9da8-dfd9274f8557",
+        "price": 19.99
+    },
+    {
+        "id": 200,
+        "name": "Train Set",
+        "category": "Building Blocks",
+        "img": "https://shop.sciencemuseum.org.uk/cdn/shop/products/497909-train-set-retro-classic-4_eae4c9fe-8d10-4036-9fdd-e9b731b86a85.jpg?v=1624885556",
+        "price": 59.99
+    }
+
+]

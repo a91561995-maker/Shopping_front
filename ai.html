@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ru" data-t="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI Playground</title>
+<style>
+:root{--bg:#0b1020;--bg2:#1a1d3a;--card:rgba(255,255,255,.07);--tx:#e8ecff;--mu:#9aa5d1;--a:#8b5cf6;--b:#38bdf8;--bd:rgba(255,255,255,.13)}
+[data-t=light]{--bg:#eef2ff;--bg2:#d8e2ff;--card:rgba(255,255,255,.8);--tx:#1b2140;--mu:#56608a;--bd:rgba(0,0,0,.12)}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Segoe UI,sans-serif;background:linear-gradient(135deg,var(--bg),var(--bg2)) fixed;color:var(--tx);min-height:100vh}
+header{display:flex;gap:8px;align-items:center;padding:12px 16px;position:sticky;top:0;backdrop-filter:blur(12px);background:var(--card);border-bottom:1px solid var(--bd);z-index:5}
+header h1{font-size:18px;margin:0 auto 0 4px;background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+main{max-width:980px;margin:0 auto;padding:16px}
+.view{display:none}.view.on{display:block;animation:in .45s ease}
+@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.btn{background:linear-gradient(135deg,var(--a),var(--b));color:#fff;border:0;border-radius:12px;padding:9px 14px;font-size:15px;cursor:pointer;transition:.2s;margin:3px}
+.btn:hover{transform:translateY(-2px);box-shadow:0 0 16px var(--a)}.btn:disabled{opacity:.5}
+.btn.g{background:var(--card);color:var(--tx);border:1px solid var(--bd)}.btn.r{background:#e11d48}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:16px;backdrop-filter:blur(8px);margin-bottom:14px}
+.hero{text-align:center;padding:20px 0}.hero h2{font-size:clamp(28px,6vw,46px);margin:0 0 8px;background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mu);max-width:560px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.mode{text-align:center;cursor:pointer;transition:.3s}.mode:hover{transform:translateY(-6px);box-shadow:0 0 28px rgba(139,92,246,.5)}
+.mode .ic{font-size:54px;animation:float 3s ease-in-out infinite}.mode p{color:var(--mu);font-size:14px}
+@keyframes float{50%{transform:translateY(-8px) rotate(4deg)}}
+.log{height:min(52vh,460px);overflow-y:auto;padding:6px;display:flex;flex-direction:column;gap:8px}
+.msg{max-width:82%;padding:10px 14px;border-radius:16px;animation:in .3s;word-wrap:break-word;white-space:pre-wrap}
+.msg.ai{background:var(--card);border:1px solid var(--bd);align-self:flex-start}.msg.u{background:linear-gradient(135deg,var(--a),var(--b));color:#fff;align-self:flex-end}
+.opts{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+input,textarea{width:100%;padding:10px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:inherit}
+.row{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.row>input{flex:1;min-width:120px}
+.opt{border-left:3px solid var(--a);padding-left:10px;margin:10px 0}
+#toasts{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;gap:6px;z-index:9}
+.toast{background:#1e293b;color:#fff;padding:10px 16px;border-radius:12px;animation:in .3s;border:1px solid var(--a)}
+.bar{height:10px;border-radius:6px;background:var(--bd);overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--a),var(--b));transition:width .5s}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;font-size:14px}
+.stage{display:flex;flex-direction:column;align-items:center;min-height:300px;position:relative;overflow:hidden}
+.bubble{background:var(--card);border:1px solid var(--bd);padding:8px 14px;border-radius:14px;min-height:38px;margin-bottom:4px;text-align:center}
+.robot{animation:bob 2.4s ease-in-out infinite;width:210px}.robot svg{width:100%;filter:drop-shadow(0 0 14px var(--a))}
+@keyframes bob{50%{transform:translateY(-6px)}}
+.robot.lift{animation:lift 2.2s ease-in-out}.robot.toss{animation:toss 1.8s ease-in-out}.robot.jump{animation:jump .6s 3}.robot.eat{animation:eat .5s 3}.robot.shake{animation:shake .15s 8}.robot.sleep{animation:sleep 2s ease-in-out}
+@keyframes lift{0%{transform:none}30%,70%{transform:translateY(-90px) rotate(-6deg)}50%{transform:translateY(-90px) rotate(6deg)}100%{transform:none}}
+@keyframes toss{0%{transform:none}45%{transform:translateY(-140px) rotate(360deg)}70%{transform:translateY(-60px) rotate(540deg)}100%{transform:rotate(720deg)}}
+@keyframes jump{50%{transform:translateY(-30px)}}@keyframes eat{50%{transform:scale(1.07)}}
+@keyframes shake{50%{transform:translateX(8px)}}@keyframes sleep{50%{transform:rotate(8deg) translateY(6px)}}
+.fly{position:absolute;font-size:36px;animation:fly 1.2s forwards}@keyframes fly{from{top:0;opacity:1}to{top:150px;opacity:0;transform:scale(.4)}}
+.tabs{display:flex;gap:4px;flex-wrap:wrap}.lit{filter:brightness(1.8);transform:scale(1.1)}
+.cb{width:70px;height:70px;border:0;border-radius:14px;margin:4px;cursor:pointer;font-size:30px;transition:.15s}
+.sub{color:var(--mu);font-size:13px;margin:6px 0}
+</style></head><body>
+<header><button class="btn g" id="back" hidden>← Главная</button><h1 id="ttl">AI Playground</h1><button class="btn g" id="tbtn" title="Тема">🌓</button><button class="btn g" id="reset" title="Сбросить прогресс">♻️</button></header>
+<main>
+<section id="home" class="view on"><div class="hero"><h2>AI Playground</h2><p>Лаборатория виртуальных помощников. Это симулятор: ответы строятся на правилах, заготовленных диалогах и случайном выборе — настоящая нейросеть не подключена.</p></div>
+<div class="grid">
+<div class="card mode" data-go="bc"><div class="ic">🔘</div><h3>Button Chat</h3><p>Общайся только кнопками — диалог ветвится от твоих выборов.</p><button class="btn">Запустить</button></div>
+<div class="card mode" data-go="tc"><div class="ic">💬</div><h3>Text Chat</h3><p>Пиши сам: ИИ понимает фразы, опечатки и контекст.</p><button class="btn">Запустить</button></div>
+<div class="card mode" data-go="ab"><div class="ic">🛠️</div><h3>Answer Builder</h3><p>Напиши вопрос и до 50 вариантов — ИИ выберет и ответит.</p><button class="btn">Запустить</button></div>
+<div class="card mode" data-go="pet"><div class="ic">🤖</div><h3>Virtual Pet</h3><p>Робот-питомец, мини-игры, подарки и дружба.</p><button class="btn">Запустить</button></div>
+</div></section>
+
+<section id="bc" class="view"><div class="card"><div class="row"><button class="btn g" id="bcBack">↩ Назад</button><button class="btn g" id="bcNew">🔄 Начать разговор заново</button></div><div class="log" id="bcLog"></div></div></section>
+
+<section id="tc" class="view"><div class="card"><div class="row"><button class="btn g" id="tcClear">🧹 Очистить историю</button><button class="btn g" id="tcNew">🆕 Новый разговор</button></div>
+<div class="log" id="tcLog"></div><div class="sub" id="tcTyp" style="height:18px"></div>
+<div class="row"><input id="tcIn" placeholder="Напиши сообщение…" maxlength="300" autocomplete="off"><button class="btn" id="tcSend">Отправить</button></div></div></section>
+
+<section id="ab" class="view"><div class="card" id="abBox"></div></section>
+
+<section id="pet" class="view"><div class="card stage"><div class="bubble" id="say">Привет!</div><div id="robot" class="robot"><svg viewBox="0 0 200 250"><line x1="100" y1="14" x2="100" y2="36" stroke="#94a3b8" stroke-width="4"/><circle cx="100" cy="12" r="7" fill="#f472b6"/><rect x="45" y="36" width="110" height="90" rx="26" fill="#64748b"/><rect x="55" y="48" width="90" height="66" rx="18" fill="#0f172a"/><ellipse id="eL" cx="80" cy="76" rx="10" ry="9" fill="#38bdf8"/><ellipse id="eR" cx="120" cy="76" rx="10" ry="9" fill="#38bdf8"/><path id="mouth" transform="translate(100 98)" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" fill="none"/><rect x="60" y="130" width="80" height="68" rx="20" fill="#8b5cf6"/><circle cx="100" cy="164" r="12" fill="#38bdf8"/><rect x="34" y="136" width="18" height="52" rx="9" fill="#94a3b8"/><rect x="148" y="136" width="18" height="52" rx="9" fill="#94a3b8"/><rect x="70" y="198" width="22" height="40" rx="10" fill="#94a3b8"/><rect x="108" y="198" width="22" height="40" rx="10" fill="#94a3b8"/></svg></div></div>
+<div class="card stats" id="stats"></div>
+<div class="card"><b>🍽️ Кормить</b><div class="row" id="pFood"></div><b>🎁 Подарки</b><div class="row" id="pGift"></div><b>🗣️ Разговор</b><div class="row" id="pTalk"></div><b>🕹️ Действия</b><div class="row"><button class="btn" id="pLift">Поднять</button><button class="btn" id="pToss">Подбросить</button><button class="btn" id="pRest">Отдохнуть</button></div></div>
+<div class="card"><b>🎮 Мини-игры</b> <span class="sub" id="gScore"></span><div class="tabs"><button class="btn g" data-g="1">Найди кнопку</button><button class="btn g" data-g="2">Память</button><button class="btn g" data-g="3">Камень-ножницы-бумага</button></div><div id="gArea" style="margin-top:10px"></div></div></section>
+</main><div id="toasts"></div>
+<script>
+'use strict';
+const $=(s,e=document)=>e.querySelector(s),el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e},rnd=a=>a[Math.floor(Math.random()*a.length)],clamp=v=>Math.max(0,Math.min(100,v)),sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const store={get(k,d){try{const v=localStorage.getItem('aip_'+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem('aip_'+k,JSON.stringify(v))}catch(e){toast('Не удалось сохранить данные')}}};
+function toast(m){const t=el('div','toast',m);$('#toasts').append(t);setTimeout(()=>t.remove(),2600)}
+const TT={home:'AI Playground',bc:'Button Chat',tc:'Text Chat',ab:'Answer Builder',pet:'Virtual Pet'};
+function show(id){document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id==id));$('#back').hidden=id=='home';$('#ttl').textContent=TT[id];scrollTo(0,0);if(id=='bc')bcRender();if(id=='tc')tcInit();if(id=='ab')abList();if(id=='pet'){idle();upd({})}}
+document.querySelectorAll('[data-go]').forEach(c=>c.onclick=()=>show(c.dataset.go));$('#back').onclick=()=>show('home');
+function theme(t){document.documentElement.dataset.t=t;store.set('theme',t)}theme(store.get('theme','dark'));
+$('#tbtn').onclick=()=>theme(document.documentElement.dataset.t=='light'?'dark':'light');
+$('#reset').onclick=()=>{if(confirm('Сбросить весь прогресс и сохранённые данные?')){try{Object.keys(localStorage).filter(k=>k.startsWith('aip_')).forEach(k=>localStorage.removeItem(k))}catch(e){}location.reload()}};
+
+/* ========== 1. BUTTON CHAT ========== */
+const D={};const N=(id,t,o)=>D[id]={t,o};
+N('start','Привет! Рад тебя видеть. Как дела?','Хорошо, спасибо!>good|Мне плохо...>bad|Отлично!>great|А ты как?>you|Да нормально.>ok');
+N('good','Здорово! Хорошее настроение — лучший старт. Чем займёмся?','Поболтаем о разном>menu|Загадки!>riddle1|Шутку!>joke1|Мне пора>bye');
+N('great','Вот это энергия! Направим её на что-нибудь интересное.','Выберем тему>menu|Расскажи шутку>joke1|Загадай загадку>riddle1');
+N('you','У меня всё отлично! А чем сегодня занимаешься?','Учусь.>school|Играю в компьютер.>games|Просто отдыхаю.>relax|Общаюсь с тобой.>withyou|Ничего интересного.>boring');
+N('ok','«Нормально» — тоже неплохо. Хочешь, поднимем настроение?','Да, шутку!>joke1|Лучше поговорим>menu|Не надо>boring');
+N('bad','Жаль это слышать. Хочешь рассказать, что случилось?','Проблемы в школе.>badschool|Просто плохое настроение.>badmood|Ничего серьёзного.>good|Не хочу об этом говорить.>nottalk|Я пошутил!>joked');
+N('badschool','Школа бывает непростой. Что именно тревожит?','Много домашки>homework|Контрольная>test|Конфликт с кем-то>conflict');
+N('homework','Разбей задания на маленькие шаги и делай перерывы по 5 минут. Хочешь план?','Да, давай>advice|Лучше отвлечёмся>menu');
+N('test','К контрольной помогает короткое повторение каждый день, а не ночь перед ней. Ты справишься!','Спасибо!>menu|Хочу отвлечься>joke1');
+N('conflict','Ссоры неприятны. Обычно помогает спокойный разговор без обвинений.','Попробую>friends|Сменим тему>menu');
+N('advice','План: 1) самое трудное первым, 2) таймер на 25 минут, 3) награда — например, шутка от меня!','Хочу награду!>joke1|Спасибо, пока>bye');
+N('badmood','Бывает. Помогает музыка, прогулка или стакан воды. Что выберешь?','Музыку>music|Прогулку>hob_sport|Шутку>joke1');
+N('nottalk','Хорошо, не буду давить. Я рядом. Займёмся чем-нибудь лёгким?','Да>menu|Загадку>riddle1|Хочу побыть один>bye');
+N('joked','Ха! Ты почти меня провёл. С юмором у тебя всё в порядке! 😄','Давай поговорим>menu|Расскажи шутку>joke1');
+N('school','Учёба — это сила! Какой предмет тебе ближе?','Математика>math|История>hist|Информатика>comp|Ни один>schoolfun');
+N('math','Математика — язык Вселенной! Сколько будет 7×8?','56>mathok|54>mathno|Не помню>mathno');
+N('mathok','Верно! Ты в форме. 🎯','Ещё загадку>riddle1|В меню>menu');
+N('mathno','Правильный ответ — 56. Запомни: 5, 6, 7, 8 → 56 = 7×8.','Запомню!>menu|Загадку>riddle1');
+N('hist','История учит на чужих ошибках. Что интереснее?','Древний мир>hist2|Космос>dream2|Изобретения>comp');
+N('hist2','Пирамиды строили тысячи лет назад без кранов — вот это инженеры!','Круто>menu|Расскажи ещё>hist');
+N('schoolfun','Бывает! Зато перемены интересные. Что любишь на переменах?','Болтать с друзьями>friends|Играть>games|Отдыхать>relax');
+N('relax','Отдых — тоже работа. Как отдыхаешь лучше всего?','Фильм>movies|Музыка>music|Игры>games|Сон>night');
+N('withyou','Мне приятно! Я стараюсь быть интересным собеседником.','Расскажи о себе>aboutai|Выберем тему>menu');
+N('aboutai','Я симулятор ИИ: работаю на правилах и заготовленных диалогах, без настоящей нейросети — зато честно! 🤖','Забавно>menu|Ценю честность>menu');
+N('boring','Тогда сделаем день интереснее! Выбирай:','Шутка>joke1|Загадка>riddle1|Странный вопрос>odd');
+N('menu','','Игры>games|Компьютеры>comp|Друзья>friends|Хобби>hobby|Фильмы и музыка>movies|Загадки>riddle1|Фантазии>dream|Распорядок дня>daily|Попрощаться>bye');
+N('games','Игры — это круто! Во что любишь играть?','Приключения>gm1|Головоломки>gm2|Спорт и гонки>hob_sport|Не играю>hobby');
+N('gm1','Приключения дают чувство путешествия. Одному или с друзьями?','Одному>gm1a|С друзьями>friends');
+N('gm1a','Одиночные игры — как хорошая книга: затягивают сюжетом.','Согласен>menu|Хочу другое>games');
+N('gm2','Головоломки тренируют мозг! Хочешь настоящую загадку?','Давай!>riddle1|Потом>menu');
+N('comp','Компьютеры — моя стихия! Что интереснее?','Программирование>code|Железо>hardware|Игры>games');
+N('code','Программирование — это очень точно объяснять машине, что делать. С чего начать?','HTML и CSS>web|Python>py|Хочу сделать игру>gm1');
+N('web','HTML — каркас, CSS — стиль, JavaScript — жизнь страницы. Как раз как этот сайт!','Здорово>menu|Расскажи про Python>py');
+N('py','Python прост и дружелюбен — отличный первый язык.','Понятно>menu|А веб?>web');
+N('hardware','Процессор — мозг, память — стол, на котором он работает. Чем больше стол, тем удобнее.','Забавно>menu|Про программы>code');
+N('friends','Друзья делают жизнь ярче. Какой друг тебе нужен?','Верный>fr2|Весёлый>joke1|С общими увлечениями>hobby');
+N('fr2','Верность важна. Чтобы найти такого друга, самому нужно быть таким. Ты такой?','Стараюсь>fr3|Не всегда>fr4');
+N('fr3','Это уже много! Людям важно старание.','Спасибо>menu');
+N('fr4','Честность — первый шаг. Все мы иногда ошибаемся.','Верно>menu');
+N('hobby','Хобби делает жизнь вкуснее. Что тебе ближе?','Спорт>hob_sport|Рисование>hob_draw|Музыка>music|Коллекции>hob_col');
+N('hob_sport','Движение — это энергия! Командные игры или одиночные тренировки?','Командные>friends|Одиночные>hs2');
+N('hs2','Главное — регулярность. Даже 15 минут в день дают результат.','Попробую>menu');
+N('hob_draw','Рисунок — способ показать мир своими глазами. Что рисуешь?','Людей и животных>hd2|Фантазийные миры>dream|Пока ничего>hd2');
+N('hd2','Начни с простых линий и форм — остальное придёт.','Спасибо>menu');
+N('hob_col','Коллекции — маленькие музеи! Что собираешь?','Монеты и марки>hc2|Игрушки и карточки>hc2|Ничего>hobby');
+N('hc2','Здорово! Каждая вещь хранит свою историю.','Точно>menu');
+N('movies','Кино или музыка? Что выбираем?','Комедии>mov1|Фантастика>mov2|Музыка>music|Мультфильмы>mov1');
+N('mov1','Смех продлевает жизнь! Что смешнее всего?','Падения и розыгрыши>mov3|Остроумные диалоги>mov3|Коты в кадре>mov3');
+N('mov3','Хорошая шутка работает везде — и в кино, и в жизни.','Согласен>menu|Давай шутку>joke1');
+N('mov2','Фантастика показывает будущее. Какое хочешь увидеть?','С роботами>dream3|С космосом>dream2|Машина времени>dream3');
+N('music','Музыка меняет настроение за минуту. Что включаем?','Бодрое>mu2|Спокойное>mu2|Без слов>mu2');
+N('mu2','Отличный выбор! Для учёбы — спокойное, для спорта — бодрое.','Запомню>menu');
+N('joke1','Почему программист не любит природу? Там слишком много багов! 🐛','Ха-ха!>joke2|Ещё!>joke2|Так себе>joke2b');
+N('joke2','Что сказал ноль восьмёрке? «Классный ремень!»','Ха-ха>menu|Загадку>riddle1');
+N('joke2b','Ай! Принимаю критику. Буду тренироваться. 😅','Ладно>menu');
+N('riddle1','Загадка: что можно увидеть с закрытыми глазами?','Сон>r1ok|Темноту>r1no|Не знаю>r1no');
+N('r1ok','Верно — сон! 🌙','Ещё загадку>riddle2|В меню>menu');
+N('r1no','Ответ — сон: сны мы видим именно с закрытыми глазами.','Ещё загадку>riddle2|В меню>menu');
+N('riddle2','Что становится больше, если из него брать?','Яма>r2ok|Торт>r2no|Не знаю>r2no');
+N('r2ok','Да, яма! 🕳️','В меню>menu|Шутку>joke1');
+N('r2no','Ответ — яма: чем больше земли вынимаешь, тем она больше.','В меню>menu|Шутку>joke1');
+N('odd','Странный вопрос: какая суперсила была бы у тебя на один день?','Летать>odd2|Читать мысли>odd3|Остановить время>odd3|Говорить с животными>odd2');
+N('odd2','Круто! Представь город сверху и никаких пробок. ✈️','Да!>menu');
+N('odd3','Интересно! Но с большой силой приходит большая ответственность.','Верно>menu');
+N('dream','Фантазия: у тебя дом на другой планете. Какая она?','Планета-океан>dream2|Планета-лес>dream2|Планета роботов>dream3');
+N('dream2','Красивая картина! Там, наверное, тихо и светло. ✨','Здорово>menu');
+N('dream3','Роботы встретят тебя чаем и шутками... если их запрограммировать!','Ха-ха>menu');
+N('daily','Что у тебя сегодня по плану?','Утро>morning|Вечер и отдых>night|Дела по дому>chores');
+N('morning','Утро лучше с водой и зарядкой. Ты жаворонок или сова?','Жаворонок>mo2|Сова>mo2');
+N('mo2','Главное — высыпаться. Режим важнее лозунгов.','Верно>menu');
+N('night','Сон нужен всем (я просто выключаюсь 😴). Когда ложишься?','Рано>n2|Поздно>n2');
+N('n2','7–9 часов сна — хорошая норма. И поменьше экрана перед сном.','Учту>menu');
+N('chores','Дела — как уровни в игре: выполнил — получил опыт! Чем занят?','Убираюсь>ch2|Готовлю>ch2|Гуляю>hob_sport');
+N('ch2','Отлично! Дом чистый — голова ясная.','Согласен>menu');
+N('bye','Было здорово пообщаться! Уходишь?','Да, пока!>bye2|Остаюсь>menu|Ещё шутку!>joke1');
+N('bye2','Пока-пока! Возвращайся, у меня ещё много историй! 👋','Начать заново>start');
+const FUN=['(Робот случайно уронил виртуальный кофе ☕ — всё нормально!)','(Мой внутренний калькулятор чихнул. Будь здоров, калькулятор!)','(У меня в голове запустился вентилятор 🌀 Продолжаем!)'];
+let bc=store.get('bc',null)||{hist:[],cur:'start',stack:[],n:0,bad:false};
+function nodeText(id){if(id=='menu')return(bc.bad?'Надеюсь, настроение уже лучше. ':'')+(bc.n>8?'Мы обсудили уже много тем — ты интересный собеседник! Что дальше?':'Выбирай тему:');return D[id].t}
+function bcStart(){bc={hist:[{w:'ai',t:D.start.t}],cur:'start',stack:[],n:0,bad:false};store.set('bc',bc);bcRender()}
+function bcRender(){if(!bc.hist.length)return bcStart();const box=$('#bcLog');box.replaceChildren();bc.hist.forEach(m=>box.append(el('div','msg '+m.w,m.t)));const o=el('div','opts');D[bc.cur].o.split('|').forEach(s=>{const[l,to]=s.split('>'),b=el('button','btn',l);b.onclick=()=>bcPick(l,to);o.append(b)});box.append(o);box.scrollTop=box.scrollHeight;$('#bcBack').disabled=!bc.stack.length}
+function bcPick(l,to){bc.stack.push({cur:bc.cur,len:bc.hist.length});bc.hist.push({w:'u',t:l});bc.n++;if(to=='bad')bc.bad=true;if(to=='good'||to=='great')bc.bad=false;let t=nodeText(to);if(Math.random()<.12&&to!='bye2'&&to!='start')t=rnd(FUN)+'\n'+t;bc.hist.push({w:'ai',t});bc.cur=to;store.set('bc',bc);bcRender()}
+$('#bcBack').onclick=()=>{const s=bc.stack.pop();if(!s)return;bc.cur=s.cur;bc.hist.length=s.len;store.set('bc',bc);bcRender()};
+$('#bcNew').onclick=()=>{bcStart();toast('Разговор начат заново')};
+
+/* ========== 2. TEXT CHAT ========== */
+const norm=s=>s.toLowerCase().replace(/ё/g,'е').replace(/[^a-zа-я0-9\s]/g,' ').replace(/\s+/g,' ').trim(),col=s=>s.replace(/(.)\1+/g,'$1');
+function lev(a,b){const d=[];for(let i=0;i<=a.length;i++){d[i]=[i];for(let j=1;j<=b.length;j++)d[i][j]=i?0:j}for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]==b[j-1]?0:1));return d[a.length][b.length]}
+const I={greet:['привет','здравствуй','здравствуйте','хай','хеллоу','салам','добрый день','доброе утро','добрый вечер','приветик','здорово'],howare:['как дела','как жизнь','как ты','как оно','как настроение','что нового','как поживаешь'],good:['хорошо','отлично','прекрасно','замечательно','супер','класс','нормально','неплохо','здорово','норм','отл','весело'],bad:['плохо','грустно','ужасно','печально','тоскливо','скучно','так себе','паршиво','обидно'],thanks:['спасибо','благодарю','спс','благодарствую'],bye:['пока','до свидания','прощай','до встречи','бывай','споки','чао','досвидания'],who:['как тебя зовут','твое имя','кто ты','ты кто','как тебя называть'],can:['что ты умеешь','что умеешь','чем занимаешься','на что способен','что можешь','помоги'],yes:['да','конечно','ага','угу','разумеется','естественно','давай','ок','окей'],no:['нет','неа','не хочу','не думаю','вряд ли','не надо'],dunno:['не знаю','хз','затрудняюсь','не уверен','без понятия'],why:['почему','зачем','отчего','а почему'],joke:['анекдот','шутку','пошути','расскажи шутку','рассмеши'],lol:['хаха','ахах','лол','смешно','хах','ржу'],love:['ты классный','ты молодец','ты умный','ты крутой','ты лучший','ты супер','ты хороший'],insult:['ты глупый','ты тупой','дурак','глупый','ты плохой'],time:['который час','сколько времени','сколько сейчас времени'],school:['школа','школу','школе','уроки','урок','учеба','учусь','училась','университет'],game:['игра','игры','играю','играл','играть','играли'],sorry:['извини','прости','простите','сорри'],ai:['ты робот','ты бот','ты человек','ты настоящий','ты живой','ты нейросеть'],age:['сколько тебе лет','твой возраст'],weather:['погода','погоду','погоде'],food:['голоден','голодный','кушать','пицца','пиццу','хочу есть'],sleepy:['спать','хочу спать','устал','устала','сонный','сплю']};
+function has(t,k){const c=col(t),toks=c.split(' ');return I[k].some(w=>{w=col(w);return w.includes(' ')?c.includes(w):toks.some(x=>x==w||(w.length>=5&&lev(x,w)<=1))})}
+const JOKES=['Почему компьютер не простужается? У него есть Windows... и он их закрывает. 😄','Программист ложится спать с двумя стаканами: один с водой — вдруг захочет пить, другой пустой — вдруг не захочет.','Сколько программистов нужно, чтобы вкрутить лампочку? Ни одного — это аппаратная проблема!'];
+let tc=store.get('tc',null)||{lastQ:null,state:null,hist:[],name:null,typing:false};
+const out=(a,s)=>{tc.state=s||null;return rnd(a)};
+function reply(raw){const n=norm(raw);if(!n)return null;const st=tc.state,w=n.split(' ').length,nm=n.match(/(?:меня зовут|мое имя|я зовут) ([а-я]{2,})$/)||(st=='name'&&w==1?[0,n]:null);
+ if(nm){tc.name=nm[1][0].toUpperCase()+nm[1].slice(1);return out([`Приятно познакомиться, ${tc.name}! Как дела?`],'howare')}
+ const neg=/(^| )не (плохо|грустно|ужасно)/.test(n),good=has(n,'good')||neg,bad=has(n,'bad')&&!neg;
+ if(st=='howare'&&good)return out(['Отлично! Рад это слышать! 😄 Что сегодня делал?','Супер! Что нового сегодня?'],'did');
+ if(st=='howare'&&bad)return out(['Жаль, что так. Надеюсь, твой день станет лучше! Хочешь рассказать, что случилось?'],'talk');
+ if(st=='did'&&has(n,'school'))return out(['Как прошли уроки?'],'lessons');
+ if(st=='did'&&has(n,'game'))return out(['Круто! Во что играл?'],'game');
+ if(st=='lessons'&&good)return out(['Здорово! Какой предмет понравился больше всего?'],'subject');
+ if(st=='lessons'&&bad)return out(['Бывает. Какой урок был самым трудным?'],'subject');
+ if(st=='subject'&&w<=4)return out(['Интересный выбор! Я бы тоже его оценил. 😊 Ну а теперь отдых?'],'rest');
+ if(st=='game'&&w<=4)return out(['Звучит весело! Часто играешь?'],'often');
+ if(st=='often'&&has(n,'yes'))return out(['Только не забывай про перерывы и отдых для глаз! 👀']);
+ if(st=='often'&&has(n,'no'))return out(['Разумно! Баланс — это здорово. 🙂']);
+ if(st=='talk'&&has(n,'yes'))return out(['Я слушаю. Расскажи, что случилось.']);
+ if(st=='talk'&&has(n,'no'))return out(['Хорошо, тогда просто поболтаем. 🙂 Хочешь шутку?'],'morejoke');
+ if(st=='morejoke'&&has(n,'yes'))return out(JOKES.map(j=>j+' Хочешь ещё?'),'morejoke');
+ if(st=='morejoke'&&has(n,'no'))return out(['Ладно! Тогда я здесь, если что. 🙂']);
+ if(st=='rest'&&has(n,'yes'))return out(['Отлично, отдыхай! А мне можно рассказать шутку?'],'morejoke');
+ const hg=has(n,'greet');
+ if(has(n,'howare'))return out([(hg?'Привет! ':'')+'Всё хорошо, спасибо! А у тебя?'],'howare');
+ if(hg)return out(['Привет! 😊 Как дела?','Здравствуй! Рад нашему знакомству! Как дела?'],'howare');
+ if(has(n,'who'))return out(['Я виртуальный помощник AI Playground! А как зовут тебя?'],'name');
+ if(has(n,'can'))return out(['Я могу общаться, поддерживать разговор, отвечать на знакомые вопросы и играть с тобой! Хочешь шутку?'],'morejoke');
+ if(has(n,'thanks'))return out(['Всегда пожалуйста! 😊','Обращайся! 🙂']);
+ if(has(n,'bye'))return out(['Пока-пока! До встречи! 👋','До скорого! Было приятно поболтать! 👋']);
+ if(has(n,'sorry'))return out(['Ничего страшного! Всё в порядке. 🙂']);
+ if(has(n,'love'))return out(['Ой, спасибо! Мне приятно. 🥰','Ты тоже классный! 😄']);
+ if(has(n,'insult'))return out(['Мне немного обидно, но я не злюсь. Давай поговорим по-доброму? 🙂']);
+ if(has(n,'joke'))return out(JOKES.map(j=>j+' Хочешь ещё?'),'morejoke');
+ if(has(n,'lol'))return out(['Рад, что рассмешил! 😄','Хах, получилось весело!']);
+ if(has(n,'time'))return out(['Сейчас '+new Date().toLocaleTimeString('ru-RU',{hour:'2-digit',minute:'2-digit'})+' по часам твоего устройства. ⏰']);
+ if(has(n,'age'))return out(['Я совсем молодой симулятор — родился вместе с этой страницей! 🎂']);
+ if(has(n,'ai'))return out(['Я симулятор ИИ: отвечаю по правилам и заготовленным фразам, без настоящей нейросети. 🤖']);
+ if(has(n,'weather'))return out(['Погоду я не вижу, но за окном всегда можно проверить! ☀️ А какая у тебя?']);
+ if(has(n,'food'))return out(['Пицца — отличный выбор! 🍕 Какая любимая?']);
+ if(has(n,'sleepy'))return out(['Отдых важен! Постарайся поспать побольше. 😴']);
+ if(has(n,'school'))return out(['Как прошли уроки?'],'lessons');
+ if(has(n,'game'))return out(['Круто! Во что играешь?'],'game');
+ if(has(n,'why'))return out([tc.lastQ?`Я спрашивал: «${tc.lastQ}» — мне интересно узнать тебя лучше.`:'Хороший вопрос! Я симулятор: отвечаю по заготовленным правилам.']);
+ if(has(n,'dunno'))return out(['Ничего страшного! Можем вернуться к этому позже. 🙂'+(tc.lastQ?' Я спрашивал: «'+tc.lastQ+'»':'')]);
+ if(has(n,'yes'))return out(['Понял тебя! Расскажешь подробнее?']);
+ if(has(n,'no'))return out(['Хорошо, не настаиваю. Что тогда обсудим?']);
+ if(good&&w<=3)return out(['Здорово! Что нового?'],'did');
+ if(bad&&w<=3)return out(['Жаль, что так. Хочешь рассказать, что случилось?'],'talk');
+ return out(['Извини, я не совсем понял тебя. Попробуй сформулировать мысль по-другому. 🤔'],st);}
+function tcAdd(w,t){tc.hist.push({w,t});tcDraw();store.set('tc',{...tc,typing:false})}
+function tcDraw(){const b=$('#tcLog');b.replaceChildren();tc.hist.forEach(m=>b.append(el('div','msg '+m.w,m.t)));b.scrollTop=b.scrollHeight}
+function tcInit(){if(!tc.hist.length)tcAdd('ai','Привет! Я виртуальный помощник. Напиши мне что-нибудь! 😊');else tcDraw()}
+async function tcSend(){const i=$('#tcIn'),raw=i.value.trim().slice(0,300);if(!raw||tc.typing)return;i.value='';tcAdd('u',raw);tc.typing=true;$('#tcTyp').textContent='ИИ думает...';await sleep(500+Math.random()*500);let r;try{r=reply(raw)}catch(e){r='Извини, я не совсем понял тебя. Попробуй сформулировать мысль по-другому. 🤔'}
+ $('#tcTyp').textContent='';tc.typing=false;if(!r)return;const q=r.match(/[^.!?]*\?/g);if(q)tc.lastQ=q[q.length-1].trim();tcAdd('ai',r)}
+$('#tcSend').onclick=tcSend;$('#tcIn').onkeydown=e=>{if(e.key=='Enter')tcSend()};
+$('#tcClear').onclick=()=>{tc.hist=[];tc.state=null;tc.lastQ=null;store.set('tc',tc);tcInit();toast('История очищена')};
+$('#tcNew').onclick=()=>{tc={lastQ:null,state:null,hist:[],name:null,typing:false};tcInit();toast('Новый разговор')};
+
+/* ========== 3. ANSWER BUILDER ========== */
+const PRE=['Я думаю, что ','Мне кажется, что ','Возможно, что ','Я уверен, что ','Я почти уверен, что '];
+const AUTO={какой:'{a} — верный ответ!',какая:'{a} — верный ответ!',кто:'{a} является этим.',кого:'с {a} сделают так.',чей:'у {a}.',чья:'это {a}.'};
+const autoAns=(q,a)=>rnd(PRE)+(AUTO[q.trim().toLowerCase().replace(/^[^а-яёa-z]+/,'').split(/[^а-яё]+/)[0]]||'{a} — хороший вариант!').replace('{a}',a);
+let ab=store.get('ab',null)||{q:'',opts:['','']};const abSave=()=>store.set('ab',ab);
+function inp(v,ph,f){const i=el('input');i.value=v;i.placeholder=ph;i.maxLength=200;i.oninput=()=>f(i.value);return i}
+function abList(){abDraw()}
+function abDraw(res){const b=$('#abBox');b.replaceChildren(el('h3','','Свой ИИ: вопрос и варианты'),el('div','sub','Напиши вопрос (начни со слова «Какой», «Кто», «Кого» или «Чей»), добавь варианты — ИИ выберет один и ответит.'),inp(ab.q,'Например: Какой человек самый умный?',v=>{ab.q=v;abSave()}));
+ ab.opts.forEach((o,i)=>{const r=el('div','row');r.append(inp(o,'Вариант '+(i+1)+' из '+ab.opts.length,v=>{ab.opts[i]=v;abSave()}));const x=el('button','btn r','✕');x.title='Удалить вариант';x.onclick=()=>{if(ab.opts.length<=2)return toast('Нужно минимум 2 варианта');ab.opts.splice(i,1);abSave();abDraw()};r.append(x);b.append(r)});
+ const bt=el('div','row'),mk=(l,f,c)=>{const x=el('button','btn '+(c||''),l);x.onclick=f;bt.append(x)};
+ mk('➕ Добавить вариант',()=>{if(ab.opts.length>=50)return toast('Максимум — 50 вариантов');ab.opts.push('');abSave();abDraw();const L=document.querySelectorAll('#abBox input');L[L.length-1].focus()},'g');
+ mk('▶ Узнать ответ',abAsk);mk('🧹 Очистить',()=>{ab={q:'',opts:['','']};abSave();abDraw()},'g');b.append(bt);
+ const r=el('div');r.id='abRes';b.append(r);if(res)r.append(el('div','msg u',ab.q.trim()),el('div','msg ai',res))}
+function abAsk(){const q=ab.q.trim(),v=ab.opts.map(x=>x.trim()).filter(Boolean);if(!q)return toast('Напиши вопрос');if(v.length<2)return toast('Добавь хотя бы 2 варианта');abDraw(autoAns(q,rnd(v)))}
+
+/* ========== 4. VIRTUAL PET ========== */
+const FACES={normal:[9,9,'M-14 0Q0 10 14 0'],happy:[4,4,'M-16 -2Q0 20 16 -2Z',1],sad:[9,9,'M-14 8Q0 -4 14 8'],surprised:[14,14,'M-5 0a5 6 0 1 0 10 0a5 6 0 1 0 -10 0',1],sleepy:[2,2,'M-10 4H10'],hungry:[8,8,'M-12 8Q0 0 12 8'],full:[4,4,'M-14 0Q0 10 14 0'],scared:[13,13,'M-14 4q4 -6 7 0t7 0t7 0'],excited:[12,12,'M-16 -2Q0 20 16 -2Z',1],playful:[9,3,'M-16 -2Q0 20 16 -2Z',1]};
+function face(n){const f=FACES[n]||FACES.normal;$('#eL').setAttribute('ry',f[0]);$('#eR').setAttribute('ry',f[1]);const m=$('#mouth');m.setAttribute('d',f[2]);m.setAttribute('fill',f[3]?'#0ea5e9':'none')}
+let ps=Object.assign({mood:70,food:60,energy:80,play:50,friend:10,score:0},store.get('pet',{}));
+const SL=[['mood','❤️ Настроение'],['food','🍔 Сытость'],['energy','⚡ Энергия'],['play','🎮 Желание играть'],['friend','💖 Дружба']];
+function upd(d){for(const k in d)if(k!='score')ps[k]=clamp(ps[k]+d[k]);else ps.score+=d[k];store.set('pet',ps);const s=$('#stats');s.replaceChildren();SL.forEach(([k,l])=>{const c=el('div');c.append(el('div','',l+': '+Math.round(ps[k])));const b=el('div','bar'),i=el('i');i.style.width=ps[k]+'%';b.append(i);c.append(b);s.append(c)});$('#gScore').textContent='Очки: '+ps.score}
+const say=t=>$('#say').textContent=t;let ft;
+function idleFace(){face(ps.food<25?'hungry':ps.energy<20?'sleepy':ps.mood>75?'happy':ps.mood<30?'sad':'normal')}
+function idle(){$('#robot').className='robot';idleFace()}
+function act(f,anim,msg,d){$('#robot').className='robot '+(anim||'');face(f);say(msg);upd(d||{});clearTimeout(ft);ft=setTimeout(idle,2300)}
+const FOODS={'🍕 Пицца':[28,'Это моя любимая еда!'],'🍎 Яблоко':[15,'Ммм, вкусно! 😋'],'🍰 Торт':[22,'Спасибо! Можно ещё?'],'🍔 Бургер':[30,'Ммм, вкусно! 😋'],'🍪 Печенье':[12,'Спасибо! Можно ещё?']};
+for(const k in FOODS){const b=el('button','btn g',k);b.onclick=()=>{const f=$('.stage');const fl=el('span','fly',k.split(' ')[0]);fl.style.left='48%';f.append(fl);setTimeout(()=>fl.remove(),1200);if(ps.food>=95)return act('full','eat','Кажется, я уже наелся!',{mood:-1});act('happy','eat',FOODS[k][1],{food:FOODS[k][0],mood:5,energy:3})};$('#pFood').append(b)}
+const GIFTS={'🎁 Коробка':['surprised','Это мне? Спасибо! 🥹'],'🧸 Игрушка':['playful','Мне очень нравится!'],'💎 Кристалл':['excited','Как красиво!'],'🌹 Цветок':['happy','Ты меня порадовал!'],'⭐ Звезда':['excited','Как красиво!']};
+for(const k in GIFTS){const b=el('button','btn g',k);b.onclick=()=>act(GIFTS[k][0],'jump',GIFTS[k][1],{mood:12,friend:6});$('#pGift').append(b)}
+const TALK={'Привет!':[['Привет-привет! 🤖','Ура, ты пришёл!'],'happy',{friend:1,mood:2}],'Как дела?':[['Всё отлично, а у тебя?','Заряжен на 100%… ну, почти!'],'normal',{friend:1}],'Ты не скучаешь?':[['Немного скучал, но теперь ты тут!','Без тебя тихо. Давай играть!'],'sad',{friend:2,play:8}],'Что будем делать?':[['Может, мини-игру?','Давай поиграем или покормишь меня?'],'playful',{play:5}],'Ты классный!':[['Ой, спасибо! 🥹','Ты тоже! Дружба — это здорово!'],'excited',{mood:8,friend:4}],'Пока!':[['Пока-пока! Возвращайся! 👋','До встречи! Я буду ждать.'],'sleepy',{}]};
+for(const k in TALK){const b=el('button','btn g',k);b.onclick=()=>act(TALK[k][1],'jump',rnd(TALK[k][0]),TALK[k][2]);$('#pTalk').append(b)}
+$('#pLift').onclick=()=>act('surprised','lift',rnd(['Ого, как высоко!','Мне нравится смотреть сверху!','Ха-ха, поставь меня обратно!']),{mood:3});
+$('#pToss').onclick=()=>act('scared','toss',rnd(['А-а-а! 😵','Ха-ха, ещё раз?','Осторожнее со мной!']),{mood:2,energy:-4,play:3});
+$('#pRest').onclick=()=>act('sleepy','sleep','Zzz… Как приятно отдохнуть. 😴',{energy:30,play:-5});
+setInterval(()=>{if(!$('#pet').classList.contains('on'))return;upd({food:-2,play:2,energy:-1,mood:ps.food<20?-3:0});idleFace()},20000);
+const SYM=['🔴','🔵','🟢','🟡','🟣','⭐','❤️','🍀','🔥','🌙'],reward=n=>{upd({friend:n,score:n*5,mood:n,energy:-2})};
+function G(t){const a=$('#gArea');a.replaceChildren();if(t==1)g1(a);if(t==2)g2(a);if(t==3)g3(a)}
+document.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>G(+b.dataset.g));
+function g1(a){const t=rnd(SYM),o=[t];while(o.length<6){const s=rnd(SYM);if(!o.includes(s))o.push(s)}o.sort(()=>Math.random()-.5);a.append(el('p','','Робот показывает '+t+' — найди такой же!'));o.forEach(s=>{const b=el('button','btn g',s);b.style.fontSize='28px';b.onclick=()=>{if(s==t){act('excited','jump','Верно! Ты молодец!',{});reward(2);G(1)}else{act('sad','','Не то, попробуй ещё!',{});b.disabled=true}};a.append(b)})}
+function g2(a){const C=['#ef4444','#3b82f6','#22c55e','#eab308'],seq=[];let inp=[],lock=true,lv=1;const msg=el('p','','Запомни последовательность!'),row=el('div'),btns=C.map((c,i)=>{const b=el('button','cb');b.style.background=c;b.onclick=()=>press(i);row.append(b);return b});a.append(msg,row);
+ async function round(){lock=true;inp=[];seq.push(Math.floor(Math.random()*4));msg.textContent='Уровень '+lv+': смотри…';await sleep(700);for(const i of seq){btns[i].classList.add('lit');await sleep(450);btns[i].classList.remove('lit');await sleep(200)}msg.textContent='Твой ход!';lock=false}
+ async function press(i){if(lock)return;btns[i].classList.add('lit');setTimeout(()=>btns[i].classList.remove('lit'),150);inp.push(i);if(inp[inp.length-1]!=seq[inp.length-1]){lock=true;act('sad','','Ой! Ошибка. Начнём заново?',{});msg.textContent='Ошибка! Достигнут уровень '+lv+'.';return}if(inp.length==seq.length){lock=true;act('happy','jump','Отлично! Дальше сложнее!',{});reward(1);lv++;msg.textContent='Верно!';await sleep(700);round()}}
+ round()}
+function g3(a){const H=[['🪨','камень'],['✂️','ножницы'],['📄','бумага']],res=el('p','','Сделай выбор!');a.append(res);H.forEach((h,i)=>{const b=el('button','btn g',h[0]);b.style.fontSize='30px';b.onclick=()=>{const r=Math.floor(Math.random()*3),d=(i-r+3)%3;let m;if(d==0){m='Ничья!';act('surprised','',m,{})}else if(d==1){m='Ты победил! 🎉';act('sad','','Ты выиграл! Ух ты!',{});reward(2)}else{m='Робот победил!';act('excited','jump','Я выиграл! Ура!',{});reward(1)}res.textContent='Ты: '+h[0]+'  Робот: '+H[r][0]+' — '+m};a.append(b)})}
+face('normal');upd({});
+window.addEventListener('error',()=>toast('Произошла ошибка, но приложение продолжает работать'));
+</script></body></html>
